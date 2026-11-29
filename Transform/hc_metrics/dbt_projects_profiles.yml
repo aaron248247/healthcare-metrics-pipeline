@@ -1,0 +1,10 @@
+hc_metrics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: HC_TRANSFORMER
+      warehouse: HC_WH
+      database: HC_METRICS
+      schema: STAGING
+      threads: 8

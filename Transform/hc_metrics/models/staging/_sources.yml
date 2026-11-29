@@ -1,0 +1,104 @@
+version: 2
+
+sources:
+  - name: raw
+    database: HC_METRICS
+    schema: RAW
+    loaded_at_field: _LOADED_AT
+    tables:
+      - name: citation_descriptions
+        identifier: CITATION_DESCRIPTIONS
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: covid_vax_averages
+        identifier: COVID_VAX_AVERAGES
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: covid_vax_provider
+        identifier: COVID_VAX_PROVIDER
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: data_collection_intervals
+        identifier: DATA_COLLECTION_INTERVALS
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: fire_safety_citations
+        identifier: FIRE_SAFETY_CITATIONS
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: health_citations
+        identifier: HEALTH_CITATIONS
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: ownership
+        identifier: OWNERSHIP
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: penalties
+        identifier: PENALTIES
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: provider_info
+        identifier: PROVIDER_INFO
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: quality_msr_claims
+        identifier: QUALITY_MSR_CLAIMS
+        freshness:
+          warn_after: {count: 100, period: day}
+          error_after: {count: 120, period: day}
+      - name: quality_msr_mds
+        identifier: QUALITY_MSR_MDS
+        freshness:
+          warn_after: {count: 100, period: day}
+          error_after: {count: 120, period: day}
+      - name: snf_qrp_national
+        identifier: SNF_QRP_NATIONAL
+        freshness:
+          warn_after: {count: 100, period: day}
+          error_after: {count: 120, period: day}
+      - name: snf_qrp_provider
+        identifier: SNF_QRP_PROVIDER
+        freshness:
+          warn_after: {count: 100, period: day}
+          error_after: {count: 120, period: day}
+      - name: snf_qrp_swing_beds
+        identifier: SNF_QRP_SWING_BEDS
+        freshness:
+          warn_after: {count: 100, period: day}
+          error_after: {count: 120, period: day}
+      - name: snf_vbp_aggregate
+        identifier: SNF_VBP_AGGREGATE
+        freshness: null
+      - name: snf_vbp_facility
+        identifier: SNF_VBP_FACILITY
+        freshness: null
+      - name: state_cut_points
+        identifier: STATE_CUT_POINTS
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: state_us_averages
+        identifier: STATE_US_AVERAGES
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: survey_dates
+        identifier: SURVEY_DATES
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
+      - name: survey_summary
+        identifier: SURVEY_SUMMARY
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 45, period: day}
