@@ -27,3 +27,7 @@ Transform/hc_metrics/logs/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# --- Local databases and Office temp files
+*.duckdb
+~$*
