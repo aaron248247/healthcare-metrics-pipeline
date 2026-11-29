@@ -1,0 +1,412 @@
+﻿table_name,dictionary_column,csv_header,dictionary_position,csv_position,status
+Provider_Information,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Provider_Information,Provider Name,Provider Name,2,2,matched
+Provider_Information,Provider Address,Provider Address,3,3,matched
+Provider_Information,City/Town,City/Town,4,4,matched
+Provider_Information,State,State,5,5,matched
+Provider_Information,ZIP Code,ZIP Code,6,6,matched
+Provider_Information,Telephone Number,Telephone Number,7,7,matched
+Provider_Information,Provider SSA County Code,Provider SSA County Code,8,8,matched
+Provider_Information,County/Parish,County/Parish,9,9,matched
+Provider_Information,Ownership Type,Ownership Type,10,10,matched
+Provider_Information,Number of Certified Beds,Number of Certified Beds,11,11,matched
+Provider_Information,Average Number of Residents per Day,Average Number of Residents per Day,12,12,matched
+Provider_Information,Average Number of Residents per Day Footnote,Average Number of Residents per Day Footnote,13,13,matched
+Provider_Information,Provider Type,Provider Type,14,14,matched
+Provider_Information,Provider Resides in Hospital,Provider Resides in Hospital,15,15,matched
+Provider_Information,Legal Business Name,Legal Business Name,16,16,matched
+Provider_Information,Date First Approved to Provide Medicare and Medicaid services,Date First Approved to Provide Medicare and Medicaid Services,17,17,matched_after_normalising
+Provider_Information,Affiliated Entity Name,Affiliated Entity Name,18,18,matched
+Provider_Information,Affiliated Entity ID,Affiliated Entity ID,19,19,matched
+Provider_Information,Continuing Care Retirement Community,Continuing Care Retirement Community,20,20,matched
+Provider_Information,Special Focus Status,Special Focus Status,21,21,matched
+Provider_Information,Abuse Icon,Abuse Icon,22,22,matched
+Provider_Information,Most Recent Health Inspection More Than 2 Years Ago,Most Recent Health Inspection More Than 2 Years Ago,23,23,matched
+Provider_Information,Provider Changed Ownership in Last 12 Months,Provider Changed Ownership in Last 12 Months,24,24,matched
+Provider_Information,With a Resident and Family Council,With a Resident and Family Council,25,25,matched
+Provider_Information,Automatic Sprinkler Systems in All Required Areas,Automatic Sprinkler Systems in All Required Areas,26,26,matched
+Provider_Information,Overall Rating,Overall Rating,27,27,matched
+Provider_Information,Overall Rating Footnote,Overall Rating Footnote,28,28,matched
+Provider_Information,Health Inspection Rating,Health Inspection Rating,29,29,matched
+Provider_Information,Health Inspection Rating Footnote,Health Inspection Rating Footnote,30,30,matched
+Provider_Information,QM Rating,QM Rating,31,31,matched
+Provider_Information,QM Rating Footnote,QM Rating Footnote,32,32,matched
+Provider_Information,Long-Stay QM Rating,Long-Stay QM Rating,33,33,matched
+Provider_Information,Long-Stay QM Rating Footnote,Long-Stay QM Rating Footnote,34,34,matched
+Provider_Information,Short-Stay QM Rating,Short-Stay QM Rating,35,35,matched
+Provider_Information,Short-Stay QM Rating Footnote,Short-Stay QM Rating Footnote,36,36,matched
+Provider_Information,Staffing Rating,Staffing Rating,37,37,matched
+Provider_Information,Staffing Rating Footnote,Staffing Rating Footnote,38,38,matched
+Provider_Information,Reported Staffing Footnote,Reported Staffing Footnote,39,39,matched
+Provider_Information,Physical Therapist Staffing Footnote,Physical Therapist Staffing Footnote,40,40,matched
+Provider_Information,Reported Nurse Aide Staffing Hours per Resident per Day,Reported Nurse Aide Staffing Hours per Resident per Day,41,41,matched
+Provider_Information,Reported LPN Staffing Hours per Resident per Day,Reported LPN Staffing Hours per Resident per Day,42,42,matched
+Provider_Information,Reported RN Staffing Hours per Resident per Day,Reported RN Staffing Hours per Resident per Day,43,43,matched
+Provider_Information,Reported Licensed Staffing Hours per Resident per Day,Reported Licensed Staffing Hours per Resident per Day,44,44,matched
+Provider_Information,Reported Total Nurse Staffing Hours per Resident per Day,Reported Total Nurse Staffing Hours per Resident per Day,45,45,matched
+Provider_Information,Total number of nurse staff hours per resident per day on the weekend,Total number of nurse staff hours per resident per day on the weekend,46,46,matched
+Provider_Information,Registered Nurse hours per resident per day on the weekend,Registered Nurse hours per resident per day on the weekend,47,47,matched
+Provider_Information,Reported Physical Therapist Staffing Hours per Resident Per Day,Reported Physical Therapist Staffing Hours per Resident Per Day,48,48,matched
+Provider_Information,Total nursing staff turnover,Total nursing staff turnover,49,49,matched
+Provider_Information,Total nursing staff turnover footnote,Total nursing staff turnover footnote,50,50,matched
+Provider_Information,Registered Nurse turnover,Registered Nurse turnover,51,51,matched
+Provider_Information,Registered Nurse turnover footnote,Registered Nurse turnover footnote,52,52,matched
+Provider_Information,Number of administrators who have left the nursing home,Number of administrators who have left the nursing home,53,53,matched
+Provider_Information,Administrator turnover footnote,Administrator turnover footnote,54,54,matched
+Provider_Information,Nursing Case-Mix Index,Nursing Case-Mix Index,55,55,matched
+Provider_Information,Nursing Case-Mix Index Ratio,Nursing Case-Mix Index Ratio,56,56,matched
+Provider_Information,Case-Mix Nurse Aide Staffing Hours per Resident per Day,Case-Mix Nurse Aide Staffing Hours per Resident per Day,57,57,matched
+Provider_Information,Case-Mix LPN Staffing Hours per Resident per Day,Case-Mix LPN Staffing Hours per Resident per Day,58,58,matched
+Provider_Information,Case-Mix RN Staffing Hours per Resident per Day,Case-Mix RN Staffing Hours per Resident per Day,59,59,matched
+Provider_Information,Case-Mix Total Nurse Staffing Hours per Resident per Day,Case-Mix Total Nurse Staffing Hours per Resident per Day,60,60,matched
+Provider_Information,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,61,61,matched
+Provider_Information,Adjusted Nurse Aide Staffing Hours per Resident per Day,Adjusted Nurse Aide Staffing Hours per Resident per Day,62,62,matched
+Provider_Information,Adjusted LPN Staffing Hours per Resident per Day,Adjusted LPN Staffing Hours per Resident per Day,63,63,matched
+Provider_Information,Adjusted RN Staffing Hours per Resident per Day,Adjusted RN Staffing Hours per Resident per Day,64,64,matched
+Provider_Information,Adjusted Total Nurse Staffing Hours per Resident per Day,Adjusted Total Nurse Staffing Hours per Resident per Day,65,65,matched
+Provider_Information,Adjusted Weekend Total Nurse Staffing Hours per Resident per Day,Adjusted Weekend Total Nurse Staffing Hours per Resident per Day,66,66,matched
+Provider_Information,Rating cycle 1 Standard Survey Health Date,Rating Cycle 1 Standard Survey Health Date,67,67,matched_after_normalising
+Provider_Information,Rating cycle 1 Total Number of Health Deficiencies,Rating Cycle 1 Total Number of Health Deficiencies,68,68,matched_after_normalising
+Provider_Information,Rating cycle 1 Number of Standard Health Deficiencies,Rating Cycle 1 Number of Standard Health Deficiencies,69,69,matched_after_normalising
+Provider_Information,Rating cycle 1 Number of Complaint Health Deficiencies,Rating Cycle 1 Number of Complaint Health Deficiencies,70,70,matched_after_normalising
+Provider_Information,Rating cycle 1 Health Deficiency Score,Rating Cycle 1 Health Deficiency Score,71,71,matched_after_normalising
+Provider_Information,Rating cycle 1 Number of Health Revisits,Rating Cycle 1 Number of Health Revisits,72,72,matched_after_normalising
+Provider_Information,Rating cycle 1 Health Revisit Score,Rating Cycle 1 Health Revisit Score,73,73,matched_after_normalising
+Provider_Information,Rating cycle 1 Total Health Score,Rating Cycle 1 Total Health Score,74,74,matched_after_normalising
+Provider_Information,Rating cycle 2 Standard Health Survey Date,Rating Cycle 2 Standard Health Survey Date,75,75,matched_after_normalising
+Provider_Information,Rating cycle 2 Total Number of Health Deficiencies,Rating Cycle 2 Total Number of Health Deficiencies,76,76,matched_after_normalising
+Provider_Information,Rating cycle 2 Number of Standard Health Deficiencies,Rating Cycle 2 Number of Standard Health Deficiencies,77,77,matched_after_normalising
+Provider_Information,Rating cycle 2 Number of Complaint Health Deficiencies,Rating Cycle 2 Number of Complaint Health Deficiencies,78,78,matched_after_normalising
+Provider_Information,Rating cycle 2 Health Deficiency Score,Rating Cycle 2 Health Deficiency Score,79,79,matched_after_normalising
+Provider_Information,Rating cycle 2 Number of Health Revisits,Rating Cycle 2 Number of Health Revisits,80,80,matched_after_normalising
+Provider_Information,Rating cycle 2 Health Revisit Score,Rating Cycle 2 Health Revisit Score,81,81,matched_after_normalising
+Provider_Information,Rating cycle 2 Total Health Score,Rating Cycle 2 Total Health Score,82,82,matched_after_normalising
+Provider_Information,Rating cycle 3 Standard Health Survey Date,Rating Cycle 3 Standard Health Survey Date,83,83,matched_after_normalising
+Provider_Information,Rating cycle 3 Total Number of Health Deficiencies,Rating Cycle 3 Total Number of Health Deficiencies,84,84,matched_after_normalising
+Provider_Information,Rating cycle 3 Number of Standard Health Deficiencies,Rating Cycle 3 Number of Standard Health Deficiencies,85,85,matched_after_normalising
+Provider_Information,Rating cycle 3 Number of Complaint Health Deficiencies,Rating Cycle 3 Number of Complaint Health Deficiencies,86,86,matched_after_normalising
+Provider_Information,Rating cycle 3 Health Deficiency Score,Rating Cycle 3 Health Deficiency Score,87,87,matched_after_normalising
+Provider_Information,Rating cycle 3 Number of Health Revisits,Rating Cycle 3 Number of Health Revisits,88,88,matched_after_normalising
+Provider_Information,Rating cycle 3 Health Revisit Score,Rating Cycle 3 Health Revisit Score,89,89,matched_after_normalising
+Provider_Information,Rating cycle 3 Total Health Score,Rating Cycle 3 Total Health Score,90,90,matched_after_normalising
+Provider_Information,Total Weighted Health Survey Score,Total Weighted Health Survey Score,91,91,matched
+Provider_Information,Number of Facility Reported Incidents,Number of Facility Reported Incidents,92,92,matched
+Provider_Information,Number of Substantiated Complaints,Number of Substantiated Complaints,93,93,matched
+Provider_Information,Number of citations from infection control inspections,Number of Citations from Infection Control Inspections,94,94,matched_after_normalising
+Provider_Information,Number of Fines,Number of Fines,95,95,matched
+Provider_Information,Total Amount of Fines in Dollars,Total Amount of Fines in Dollars,96,96,matched
+Provider_Information,Number of Payment Denials,Number of Payment Denials,97,97,matched
+Provider_Information,Total Number of Penalties,Total Number of Penalties,98,98,matched
+Provider_Information,Location,Location,99,99,matched
+Provider_Information,Latitude,Latitude,100,100,matched
+Provider_Information,Longitude,Longitude,101,101,matched
+Provider_Information,Geocoding Footnote,Geocoding Footnote,102,102,matched
+Provider_Information,Processing Date,Processing Date,103,103,matched
+State_US_Averages,State or Nation,State or Nation,1,1,matched
+State_US_Averages,Cycle 1 Total Number of Health Deficiencies,Cycle 1 Total Number of Health Deficiencies,2,2,matched
+State_US_Averages,Cycle 1 Total Number of Fire Safety Deficiencies,Cycle 1 Total Number of Fire Safety Deficiencies,3,3,matched
+State_US_Averages,Cycle 2 Total Number of Health Deficiencies,Cycle 2 Total Number of Health Deficiencies,4,4,matched
+State_US_Averages,Cycle 2 Total Number of Fire Safety Deficiencies,Cycle 2 Total Number of Fire Safety Deficiencies,5,5,matched
+State_US_Averages,Cycle 3 Total Number of Health Deficiencies,Cycle 3 Total Number of Health Deficiencies,6,6,matched
+State_US_Averages,Cycle 3 Total Number of Fire Safety Deficiencies,Cycle 3 Total Number of Fire Safety Deficiencies,7,7,matched
+State_US_Averages,Average Number of Residents per Day,Average Number of Residents per Day,8,8,matched
+State_US_Averages,Reported Nurse Aide Staffing Hours per Resident per Day,Reported Nurse Aide Staffing Hours per Resident per Day,9,9,matched
+State_US_Averages,Reported LPN Staffing Hours per Resident per Day,Reported LPN Staffing Hours per Resident per Day,10,10,matched
+State_US_Averages,Reported RN Staffing Hours per Resident per Day,Reported RN Staffing Hours per Resident per Day,11,11,matched
+State_US_Averages,Reported Licensed Staffing Hours per Resident per Day,Reported Licensed Staffing Hours per Resident per Day,12,12,matched
+State_US_Averages,Reported Total Nurse Staffing Hours per Resident per Day,Reported Total Nurse Staffing Hours per Resident per Day,13,13,matched
+State_US_Averages,Total number of nurse staff hours per resident per day on the weekend,Total number of nurse staff hours per resident per day on the weekend,14,14,matched
+State_US_Averages,Registered Nurse hours per resident per day on the weekend,Registered Nurse hours per resident per day on the weekend,15,15,matched
+State_US_Averages,Reported Physical Therapist Staffing Hours per Resident Per Day,Reported Physical Therapist Staffing Hours per Resident Per Day,16,16,matched
+State_US_Averages,Total nursing staff turnover,Total nursing staff turnover,17,17,matched
+State_US_Averages,Registered Nurse turnover,Registered Nurse turnover,18,18,matched
+State_US_Averages,Number of administrators who have left the nursing home,Number of administrators who have left the nursing home,19,19,matched
+State_US_Averages,Nursing Case-Mix Index,Nursing Case-Mix Index,20,20,matched
+State_US_Averages,Case-Mix RN Staffing Hours per Resident per Day,Case-Mix RN Staffing Hours per Resident per Day,21,21,matched
+State_US_Averages,Case-Mix Total Nurse Staffing Hours per Resident per Day,Case-Mix Total Nurse Staffing Hours per Resident per Day,22,22,matched
+State_US_Averages,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,23,23,matched
+State_US_Averages,Number of Fines,Number of Fines,24,24,matched
+State_US_Averages,Fine Amount in Dollars,Fine Amount in Dollars,25,25,matched
+State_US_Averages,Percentage of long stay residents whose need for help with daily activities has increased,Percentage of long stay residents whose need for help with daily activities has increased,26,26,matched
+State_US_Averages,Percentage of long stay residents who lose too much weight,Percentage of long stay residents who lose too much weight,27,27,matched
+State_US_Averages,Percentage of low risk long stay residents who lose control of their bowels or bladder,Percentage of low risk long stay residents who lose control of their bowels or bladder,28,28,matched
+State_US_Averages,Percentage of long stay residents with a catheter inserted and left in their bladder,Percentage of long stay residents with a catheter inserted and left in their bladder,29,29,matched
+State_US_Averages,Percentage of long stay residents with a urinary tract infection,Percentage of long stay residents with a urinary tract infection,30,30,matched
+State_US_Averages,Percentage of long stay residents who have depressive symptoms,Percentage of long stay residents who have depressive symptoms,31,31,matched
+State_US_Averages,Percentage of long stay residents who were physically restrained,Percentage of long stay residents who were physically restrained,32,32,matched
+State_US_Averages,Percentage of long stay residents experiencing one or more falls with major injury,Percentage of long stay residents experiencing one or more falls with major injury,33,33,matched
+State_US_Averages,Percentage of long stay residents assessed and appropriately given the pneumococcal vaccine,Percentage of long stay residents assessed and appropriately given the pneumococcal vaccine,34,34,matched
+State_US_Averages,Percentage of long stay residents who received an antipsychotic medication,Percentage of long stay residents who received an antipsychotic medication,35,35,matched
+State_US_Averages,Percentage of short stay residents assessed and appropriately given the pneumococcal vaccine,Percentage of short stay residents assessed and appropriately given the pneumococcal vaccine,36,36,matched
+State_US_Averages,Percentage of short stay residents who newly received an antipsychotic medication,Percentage of short stay residents who newly received an antipsychotic medication,37,37,matched
+State_US_Averages,Percentage of long stay residents whose ability to move independently worsened,Percentage of long stay residents whose ability to move independently worsened,38,38,matched
+State_US_Averages,Percentage of long stay residents who received an antianxiety or hypnotic medication,Percentage of long stay residents who received an antianxiety or hypnotic medication,39,39,matched
+State_US_Averages,Percentage of high risk long stay residents with pressure ulcers,Percentage of high risk long stay residents with pressure ulcers,40,40,matched
+State_US_Averages,Percentage of long stay residents assessed and appropriately given the seasonal influenza vaccine,Percentage of long stay residents assessed and appropriately given the seasonal influenza vaccine,41,41,matched
+State_US_Averages,Percentage of short stay residents who made improvements in function,Percentage of short stay residents who made improvements in function,42,42,matched
+State_US_Averages,Percentage of short stay residents who were assessed and appropriately given the seasonal influenza vaccine,Percentage of short stay residents who were assessed and appropriately given the seasonal influenza vaccine,43,43,matched
+State_US_Averages,Percentage of short stay residents who were rehospitalized after a nursing home admission,Percentage of short stay residents who were rehospitalized after a nursing home admission,44,44,matched
+State_US_Averages,Percentage of short stay residents who had an outpatient emergency department visit,Percentage of short stay residents who had an outpatient emergency department visit,45,45,matched
+State_US_Averages,Number of hospitalizations per 1000 long-stay resident days,Number of hospitalizations per 1000 long-stay resident days,46,46,matched
+State_US_Averages,Number of outpatient emergency department visits per 1000 long-stay resident days,Number of outpatient emergency department visits per 1000 long-stay resident days,47,47,matched
+State_US_Averages,Processing Date,Processing Date,48,48,matched
+Nursing_Home_Data_Collection_Intervals,Measure Code,Measure Code,1,1,matched
+Nursing_Home_Data_Collection_Intervals,Measure Description,Measure Description,2,2,matched
+Nursing_Home_Data_Collection_Intervals,Data Collection Period From Date,Data Collection Period From Date,3,3,matched
+Nursing_Home_Data_Collection_Intervals,Data Collection Period Through Date,Data Collection Period Through Date,4,4,matched
+Nursing_Home_Data_Collection_Intervals,Measure Date Range,Measure Date Range,5,5,matched
+Nursing_Home_Data_Collection_Intervals,Processing Date,Processing Date,6,6,matched
+Inspection_Dates,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Inspection_Dates,Survey Date,Survey Date,2,2,matched
+Inspection_Dates,Type of Survey,Type of Survey,3,3,matched
+Inspection_Dates,Survey Cycle,Survey Cycle,4,4,matched
+Inspection_Dates,Processing Date,Processing Date,5,5,matched
+Fire_Safety_Deficiencies,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Fire_Safety_Deficiencies,Provider Name,Provider Name,2,2,matched
+Fire_Safety_Deficiencies,Provider Address,Provider Address,3,3,matched
+Fire_Safety_Deficiencies,City/Town,City/Town,4,4,matched
+Fire_Safety_Deficiencies,State,State,5,5,matched
+Fire_Safety_Deficiencies,ZIP Code,ZIP Code,6,6,matched
+Fire_Safety_Deficiencies,Survey Date,Survey Date,7,7,matched
+Fire_Safety_Deficiencies,Survey Type,Survey Type,8,8,matched
+Fire_Safety_Deficiencies,Deficiency Prefix,Deficiency Prefix,9,9,matched
+Fire_Safety_Deficiencies,Deficiency Category,Deficiency Category,10,10,matched
+Fire_Safety_Deficiencies,Deficiency Tag Number,Deficiency Tag Number,11,11,matched
+Fire_Safety_Deficiencies,Tag Version,Tag Version,12,12,matched
+Fire_Safety_Deficiencies,Deficiency Description,Deficiency Description,13,13,matched
+Fire_Safety_Deficiencies,Scope Severity Code,Scope Severity Code,14,14,matched
+Fire_Safety_Deficiencies,Deficiency Corrected,Deficiency Corrected,15,15,matched
+Fire_Safety_Deficiencies,Correction Date,Correction Date,16,16,matched
+Fire_Safety_Deficiencies,Inspection Cycle,Inspection Cycle,17,17,matched
+Fire_Safety_Deficiencies,Standard Deficiency,Standard Deficiency,18,18,matched
+Fire_Safety_Deficiencies,Complaint Deficiency,Complaint Deficiency,19,19,matched
+Fire_Safety_Deficiencies,Infection Control Inspection Deficiency,Infection Control Inspection Deficiency,20,20,matched
+Fire_Safety_Deficiencies,Citation under IDR,Citation under IDR,21,21,matched
+Fire_Safety_Deficiencies,Citation under IIDR,Citation under IIDR,22,22,matched
+Fire_Safety_Deficiencies,Location,Location,23,23,matched
+Fire_Safety_Deficiencies,Processing Date,Processing Date,24,24,matched
+Health_Deficiencies,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Health_Deficiencies,Provider Name,Provider Name,2,2,matched
+Health_Deficiencies,Provider Address,Provider Address,3,3,matched
+Health_Deficiencies,City/Town,City/Town,4,4,matched
+Health_Deficiencies,State,State,5,5,matched
+Health_Deficiencies,ZIP Code,ZIP Code,6,6,matched
+Health_Deficiencies,Survey Date,Survey Date,7,7,matched
+Health_Deficiencies,Survey Type,Survey Type,8,8,matched
+Health_Deficiencies,Deficiency Prefix,Deficiency Prefix,9,9,matched
+Health_Deficiencies,Deficiency Category,Deficiency Category,10,10,matched
+Health_Deficiencies,Deficiency Tag Number,Deficiency Tag Number,11,11,matched
+Health_Deficiencies,Deficiency Description,Deficiency Description,12,12,matched
+Health_Deficiencies,Scope Severity Code,Scope Severity Code,13,13,matched
+Health_Deficiencies,Deficiency Corrected,Deficiency Corrected,14,14,matched
+Health_Deficiencies,Correction Date,Correction Date,15,15,matched
+Health_Deficiencies,Inspection Cycle,Inspection Cycle,16,16,matched
+Health_Deficiencies,Standard Deficiency,Standard Deficiency,17,17,matched
+Health_Deficiencies,Complaint Deficiency,Complaint Deficiency,18,18,matched
+Health_Deficiencies,Infection Control Inspection Deficiency,Infection Control Inspection Deficiency,19,19,matched
+Health_Deficiencies,Citation under IDR,Citation under IDR,20,20,matched
+Health_Deficiencies,Citation under IIDR,Citation under IIDR,21,21,matched
+Health_Deficiencies,Location,Location,22,22,matched
+Health_Deficiencies,Processing Date,Processing Date,23,23,matched
+Citation_Code_Look_up,Deficiency Prefix,Deficiency Prefix,1,1,matched
+Citation_Code_Look_up,Deficiency Tag Number,Deficiency Tag Number,2,2,matched
+Citation_Code_Look_up,Deficiency Prefix and Number,Deficiency Prefix and Number,3,3,matched
+Citation_Code_Look_up,Deficiency Description,Deficiency Description,4,4,matched
+Citation_Code_Look_up,Deficiency Category,Deficiency Category,5,5,matched
+State_Level_Health_Inspection_Cut_Points,State,State,1,1,matched
+State_Level_Health_Inspection_Cut_Points,5 Stars,5 Stars,2,2,matched
+State_Level_Health_Inspection_Cut_Points,4 Stars,4 Stars,3,3,matched
+State_Level_Health_Inspection_Cut_Points,3 Stars,3 Stars,4,4,matched
+State_Level_Health_Inspection_Cut_Points,2 Stars,2 Stars,5,5,matched
+State_Level_Health_Inspection_Cut_Points,1 Star,1 Star,6,6,matched
+Survey_Summary,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Survey_Summary,Provider Name,Provider Name,2,2,matched
+Survey_Summary,Provider Address,Provider Address,3,3,matched
+Survey_Summary,City/Town,City/Town,4,4,matched
+Survey_Summary,State,State,5,5,matched
+Survey_Summary,ZIP Code,ZIP Code,6,6,matched
+Survey_Summary,Inspection Cycle,Inspection Cycle,7,7,matched
+Survey_Summary,Health Survey Date,Health Survey Date,8,8,matched
+Survey_Summary,Fire Safety Survey Date,Fire Safety Survey Date,9,9,matched
+Survey_Summary,Total Number of Health Deficiencies,Total Number of Health Deficiencies,10,10,matched
+Survey_Summary,Total Number of Fire Safety Deficiencies,Total Number of Fire Safety Deficiencies,11,11,matched
+Survey_Summary,"Count of Freedom from Abuse, Neglect, and Exploitation Deficiencies",,12,,MISSING_IN_CSV
+Survey_Summary,Count of Quality of Life and Care Deficiencies,Count of Quality of Life and Care Deficiencies,13,13,matched
+Survey_Summary,Count of Resident Assessment and Care Planning Deficiencies,Count of Resident Assessment and Care Planning Deficiencies,14,14,matched
+Survey_Summary,Count of Nursing and Physician Services Deficiencies,Count of Nursing and Physician Services Deficiencies,15,15,matched
+Survey_Summary,Count of Resident Rights Deficiencies,Count of Resident Rights Deficiencies,16,16,matched
+Survey_Summary,Count of Nutrition and Dietary Deficiencies,Count of Nutrition and Dietary Deficiencies,17,17,matched
+Survey_Summary,Count of Pharmacy Service Deficiencies,Count of Pharmacy Service Deficiencies,18,18,matched
+Survey_Summary,Count of Environmental Deficiencies,Count of Environmental Deficiencies,19,19,matched
+Survey_Summary,Count of Administration Deficiencies,Count of Administration Deficiencies,20,20,matched
+Survey_Summary,Count of Infection Control Deficiencies,Count of Infection Control Deficiencies,21,21,matched
+Survey_Summary,Count of Emergency Preparedness Deficiencies,Count of Emergency Preparedness Deficiencies,22,22,matched
+Survey_Summary,Count of Automatic Sprinkler Systems Deficiencies,Count of Automatic Sprinkler Systems Deficiencies,23,23,matched
+Survey_Summary,Count of Construction Deficiencies,Count of Construction Deficiencies,24,24,matched
+Survey_Summary,Count of Services Deficiencies,Count of Services Deficiencies,25,25,matched
+Survey_Summary,Count of Corridor Walls and Doors Deficiencies,Count of Corridor Walls and Doors Deficiencies,26,26,matched
+Survey_Summary,Count of Egress Deficiencies,Count of Egress Deficiencies,27,27,matched
+Survey_Summary,Count of Electrical Deficiencies,Count of Electrical Deficiencies,28,28,matched
+Survey_Summary,Count of Emergency Plans and Fire Drills Deficiencies,Count of Emergency Plans and Fire Drills Deficiencies,29,29,matched
+Survey_Summary,Count of Fire Alarm Systems Deficiencies,Count of Fire Alarm Systems Deficiencies,30,30,matched
+Survey_Summary,Count of Smoke Deficiencies,Count of Smoke Deficiencies,31,31,matched
+Survey_Summary,Count of Interior Deficiencies,Count of Interior Deficiencies,32,32,matched
+Survey_Summary,"Count of Gas, Vacuum, and Electrical Systems",,33,,MISSING_IN_CSV
+Survey_Summary,Count of Hazardous Area Deficiencies,Count of Hazardous Area Deficiencies,34,34,matched
+Survey_Summary,Count of Illumination and Emergency Power Deficiencies,Count of Illumination and Emergency Power Deficiencies,35,35,matched
+Survey_Summary,Count of Laboratories Deficiencies,Count of Laboratories Deficiencies,36,36,matched
+Survey_Summary,Count of Medical Gases and Anesthetizing Areas Deficiencies,,37,,MISSING_IN_CSV
+Survey_Summary,Count of Smoking Regulations Deficiencies,Count of Smoking Regulations Deficiencies,38,38,matched
+Survey_Summary,Count of Miscellaneous Deficiencies,Count of Miscellaneous Deficiencies,39,39,matched
+Survey_Summary,Location,Location,40,40,matched
+Survey_Summary,Processing Date,Processing Date,41,41,matched
+Survey_Summary,,Count of Freedom from Abuse and Neglect and Exploitation Deficiencies,,12,EXTRA_IN_CSV
+Survey_Summary,,Count of Gas and Vacuum and Electrical Systems Deficiencies,,33,EXTRA_IN_CSV
+Survey_Summary,,Count of Medical Gases and Anaesthetizing Areas Deficiencies,,37,EXTRA_IN_CSV
+MDS_Quality_Measures,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+MDS_Quality_Measures,Provider Name,Provider Name,2,2,matched
+MDS_Quality_Measures,Provider Address,Provider Address,3,3,matched
+MDS_Quality_Measures,City/Town,City/Town,4,4,matched
+MDS_Quality_Measures,State,State,5,5,matched
+MDS_Quality_Measures,ZIP Code,ZIP Code,6,6,matched
+MDS_Quality_Measures,Measure Code,Measure Code,7,7,matched
+MDS_Quality_Measures,Measure Description,Measure Description,8,8,matched
+MDS_Quality_Measures,Resident type,Resident type,9,9,matched
+MDS_Quality_Measures,Q1 Measure Score,Q1 Measure Score,10,10,matched
+MDS_Quality_Measures,Footnote for Q1 Measure Score,Footnote for Q1 Measure Score,11,11,matched
+MDS_Quality_Measures,Q2 Measure Score,Q2 Measure Score,12,12,matched
+MDS_Quality_Measures,Footnote for Q2 Measure Score,Footnote for Q2 Measure Score,13,13,matched
+MDS_Quality_Measures,Q3 Measure Score,Q3 Measure Score,14,14,matched
+MDS_Quality_Measures,Footnote for Q3 Measure Score,Footnote for Q3 Measure Score,15,15,matched
+MDS_Quality_Measures,Q4 Measure Score,Q4 Measure Score,16,16,matched
+MDS_Quality_Measures,Footnote for Q4 Measure Score,Footnote for Q4 Measure Score,17,17,matched
+MDS_Quality_Measures,Four Quarter Average Score,Four Quarter Average Score,18,18,matched
+MDS_Quality_Measures,Footnote for Four Quarter Average Score,Footnote for Four Quarter Average Score,19,19,matched
+MDS_Quality_Measures,Used in Quality Measure Five Star Rating,Used in Quality Measure Five Star Rating,20,20,matched
+MDS_Quality_Measures,Measure Period,Measure Period,21,21,matched
+MDS_Quality_Measures,Location,Location,22,22,matched
+MDS_Quality_Measures,Processing Date,Processing Date,23,23,matched
+Medicare_Claims_Quality_Measures,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Medicare_Claims_Quality_Measures,Provider Name,Provider Name,2,2,matched
+Medicare_Claims_Quality_Measures,Provider Address,Provider Address,3,3,matched
+Medicare_Claims_Quality_Measures,City/Town,City/Town,4,4,matched
+Medicare_Claims_Quality_Measures,State,State,5,5,matched
+Medicare_Claims_Quality_Measures,ZIP Code,ZIP Code,6,6,matched
+Medicare_Claims_Quality_Measures,Measure Code,Measure Code,7,7,matched
+Medicare_Claims_Quality_Measures,Measure Description,Measure Description,8,8,matched
+Medicare_Claims_Quality_Measures,Resident type,Resident type,9,9,matched
+Medicare_Claims_Quality_Measures,Adjusted Score,Adjusted Score,10,10,matched
+Medicare_Claims_Quality_Measures,Observed Score,Observed Score,11,11,matched
+Medicare_Claims_Quality_Measures,Expected Score,Expected Score,12,12,matched
+Medicare_Claims_Quality_Measures,Footnote for the Measure Score,,13,,MISSING_IN_CSV
+Medicare_Claims_Quality_Measures,Used in Quality Measure Five Star Rating,Used in Quality Measure Five Star Rating,14,14,matched
+Medicare_Claims_Quality_Measures,Measure Period,Measure Period,15,15,matched
+Medicare_Claims_Quality_Measures,Location,Location,16,16,matched
+Medicare_Claims_Quality_Measures,Processing Date,Processing Date,17,17,matched
+Medicare_Claims_Quality_Measures,,Footnote for Score,,13,EXTRA_IN_CSV
+Ownership,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Ownership,Provider Name,Provider Name,2,2,matched
+Ownership,Provider Address,Provider Address,3,3,matched
+Ownership,City/Town,City/Town,4,4,matched
+Ownership,State,State,5,5,matched
+Ownership,ZIP Code,ZIP Code,6,6,matched
+Ownership,Role played by Owner or Manager in Facility,Role played by Owner or Manager in Facility,7,7,matched
+Ownership,Owner Type,Owner Type,8,8,matched
+Ownership,Owner Name,Owner Name,9,9,matched
+Ownership,Ownership Percentage,Ownership Percentage,10,10,matched
+Ownership,Association Date,Association Date,11,11,matched
+Ownership,Location,Location,12,12,matched
+Ownership,Processing Date,Processing Date,13,13,matched
+Penalties,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Penalties,Provider Name,Provider Name,2,2,matched
+Penalties,Provider Address,Provider Address,3,3,matched
+Penalties,City/Town,City/Town,4,4,matched
+Penalties,State,State,5,5,matched
+Penalties,ZIP Code,ZIP Code,6,6,matched
+Penalties,Penalty Date,Penalty Date,7,7,matched
+Penalties,Penalty Type,Penalty Type,8,8,matched
+Penalties,Fine Amount,Fine Amount,9,9,matched
+Penalties,Payment Denial Start Date,Payment Denial Start Date,10,10,matched
+Penalties,Payment Denial Length in Days,Payment Denial Length in Days,11,11,matched
+Penalties,Location,Location,12,12,matched
+Penalties,Processing Date,Processing Date,13,13,matched
+COVID_19_Vaccination_Rates_Provider_Data,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+COVID_19_Vaccination_Rates_Provider_Data,State,State,2,2,matched
+COVID_19_Vaccination_Rates_Provider_Data,Percent of residents who are up-to-date on their vaccines,Percent of residents who are up-to-date on their vaccines,3,3,matched
+COVID_19_Vaccination_Rates_Provider_Data,Percent of staff who are up-to- date on their vaccines,Percent of staff who are up-to-date on their vaccines,4,4,matched_after_normalising
+COVID_19_Vaccination_Rates_Provider_Data,Date vaccination data last updated,Date vaccination data last updated,5,5,matched
+COVID_19_Vaccination_Rates_State_and_National_Averages,State,State,1,1,matched
+COVID_19_Vaccination_Rates_State_and_National_Averages,Percent of residents who are up-to-date on their vaccines,Percent of residents who are up-to-date on their vaccines,2,2,matched
+COVID_19_Vaccination_Rates_State_and_National_Averages,Percent of staff who are up-to- date on their vaccines,Percent of staff who are up-to-date on their vaccines,3,3,matched_after_normalising
+COVID_19_Vaccination_Rates_State_and_National_Averages,Date vaccination data last updated,Date vaccination data last updated,4,4,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,Measure Code,Measure Code,2,2,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,Score,Score,3,3,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,Footnote,Footnote,4,4,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,Start Date,Start Date,5,5,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,End Date,End Date,6,6,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,Measure Date Range,Measure Date Range,7,7,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Provider Name,Provider Name,2,2,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Address Line 1,Address Line 1,3,3,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Address Line 2,,4,,MISSING_IN_CSV
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,City/Town,City/Town,5,4,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,State,State,6,5,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,ZIP Code,ZIP Code,7,6,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,County/Parish,County/Parish,8,7,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Telephone Number,Telephone Number,9,8,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,CMS Region,CMS Region,10,9,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Measure Code,Measure Code,11,10,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Score,Score,12,11,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Footnote,Footnote,13,12,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Start Date,Start Date,14,13,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,End Date,End Date,15,14,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,Measure Date Range,Measure Date Range,16,15,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,LOCATION1,LOCATION1,17,16,matched_different_position
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,CMS Certification Number (CCN),CMS Certification Number (CCN),1,1,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Provider Name,Provider Name,2,2,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Address Line 1,Address Line 1,3,3,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Address Line 2,Address Line 2,4,4,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,City/Town,City/Town,5,5,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,State,State,6,6,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,ZIP Code,ZIP Code,7,7,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,County/Parish,County/Parish,8,8,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Telephone Number,Telephone Number,9,9,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,CMS Region,CMS Region,10,10,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Measure Code,Measure Code,11,11,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Score,Score,12,12,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Footnote,Footnote,13,13,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Start Date,Start Date,14,14,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,End Date,End Date,15,15,matched
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,Measure Date Range,MeasureDateRange,16,16,matched_after_normalising
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,LOCATION1,,17,,MISSING_IN_CSV
+FY_2024_SNF_VBP_Facility_Level_Dataset,SNF VBP Program Ranking,SNF VBP Program Ranking,1,1,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- SNF VBP Program Ranking,Footnote -- SNF VBP Program Ranking,2,2,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,CMS Certification Number (CCN),CMS Certification Number (CCN),3,3,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Provider Name,Provider Name,4,4,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Provider Address,Provider Address,5,5,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,City/Town,City/Town,6,6,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,State,State,7,7,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,ZIP Code,ZIP Code,8,8,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Baseline Period: FY 2019 Risk-Standardized Readmission Rate,Baseline Period: FY 2019 Risk-Standardized Readmission Rate,9,9,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- Baseline Period: FY 2019 Risk- Standardized Readmission Rate,Footnote -- Baseline Period: FY 2019 Risk-Standardized Readmission Rate,10,10,matched_after_normalising
+FY_2024_SNF_VBP_Facility_Level_Dataset,Performance Period: FY 2022 Risk-Standardized Readmission Rate,Performance Period: FY 2022 Risk-Standardized Readmission Rate,11,11,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- Performance Period: FY 2022 Risk- Standardized Readmission Rate,Footnote -- Performance Period: FY 2022 Risk-Standardized Readmission Rate,12,12,matched_after_normalising
+FY_2024_SNF_VBP_Facility_Level_Dataset,Achievement Score,Achievement Score,13,13,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- Achievement Score,Footnote -- Achievement Score,14,14,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Improvement Score,Improvement Score,15,15,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- Improvement Score,Footnote -- Improvement Score,16,16,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Performance Sore,,17,,MISSING_IN_CSV
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- Performance Score,Footnote -- Performance Score,18,18,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Incentive Payment Multiplier,Incentive Payment Multiplier,19,19,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,Footnote -- Incentive Payment Multiplier,Footnote -- Incentive Payment Multiplier,20,20,matched
+FY_2024_SNF_VBP_Facility_Level_Dataset,,Performance Score,,17,EXTRA_IN_CSV
+FY_2024_SNF_VBP_Aggregate_Performance,Baseline Period: FY 2019 National Average Readmission Rate,Baseline Period: FY 2019 National Average Readmission Rate,1,1,matched
+FY_2024_SNF_VBP_Aggregate_Performance,Performance Period: FY 2022 National Average Readmission Rate,Performance Period: FY 2022 National Average Readmission Rate,2,2,matched
+FY_2024_SNF_VBP_Aggregate_Performance,FY 2024 Achievement Threshold,FY 2024 Achievement Threshold,3,3,matched
+FY_2024_SNF_VBP_Aggregate_Performance,FY 2024 Benchmark,FY 2024 Benchmark,4,4,matched
+FY_2024_SNF_VBP_Aggregate_Performance,Range of Performance Scores,Range of Performance Scores,5,5,matched
+FY_2024_SNF_VBP_Aggregate_Performance,Total Number of SNFs Receiving Value-Based Incentive Payments,Total Number of SNFs Receiving Value-Based Incentive Payments,6,6,matched
+FY_2024_SNF_VBP_Aggregate_Performance,Range of Incentive Payment Multipliers,Range of Incentive Payment Multipliers,7,7,matched
+FY_2024_SNF_VBP_Aggregate_Performance,Range of Value-B ased Incentive Payments ($),Range of Value-Based Incentive Payments ($),8,8,matched_after_normalising
+FY_2024_SNF_VBP_Aggregate_Performance,Total Amount of Value- Based Incentive Payments ($),Total Amount of Value-Based Incentive Payments ($),9,9,matched_after_normalising

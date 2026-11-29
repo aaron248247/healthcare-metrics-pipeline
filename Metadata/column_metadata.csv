@@ -1,0 +1,407 @@
+﻿table_id,table_name,document_table_number,column_position,column_name,description,variable_type,source_page,physical_row
+1,Provider_Information,2,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),8,2
+1,Provider_Information,2,2,Provider Name,Provider Name,Text,8,3
+1,Provider_Information,2,3,Provider Address,Provider Street Address,Text,8,4
+1,Provider_Information,2,4,City/Town,Provider City/Town,Text,8,5
+1,Provider_Information,2,5,State,Provider State – postal abbreviation,Text (2),8,6
+1,Provider_Information,2,6,ZIP Code,Provider Zip Code,Numeric,8,7
+1,Provider_Information,2,7,Telephone Number,Provider Phone Number,Numeric,8,8
+1,Provider_Information,2,8,Provider SSA County Code,SSA county code,Numeric,8,9
+1,Provider_Information,2,9,County/Parish,Provider County/Parish Name,Text,8,10
+1,Provider_Information,2,10,Ownership Type,Nature of organization that operates a provider of services,Text,8,11
+1,Provider_Information,2,11,Number of Certified Beds,Number of Federally Certified Beds,Numeric,8,12
+1,Provider_Information,2,12,Average Number of Residents per Day,Average number of residents based on MDS daily census,Numeric,8,13
+1,Provider_Information,2,13,Average Number of Residents per Day Footnote,Footnote for Resident Census value (see footnote table for definitions of footnote codes),Numeric,8,14
+1,Provider_Information,2,14,Provider Type,Category which is most indicative of provider,Text,8,15
+1,Provider_Information,2,15,Provider Resides in Hospital,Facility Resides in Hospital Indicator,Y/N,8,16
+1,Provider_Information,2,16,Legal Business Name,Legal Business Name,Text,8,17
+1,Provider_Information,2,17,Date First Approved to Provide Medicare and Medicaid services,Date First Approved to Provide Medicare/Medicaid Services,Date,8,18
+1,Provider_Information,2,18,Affiliated Entity Name,"Unique name identifying a group of nursing homes that share at least one individual or organizational owner, officer, or entity with operational/managerial control",Text,8,19
+1,Provider_Information,2,19,Affiliated Entity ID,Unique numeric identifier assigned to each affiliated entity,Numeric,8,20
+1,Provider_Information,2,20,Continuing Care Retirement Community,Continuing Care Retirement Community Indicator,Y/N,8,21
+1,Provider_Information,2,21,Special Focus Status,"Special Focus Status (SFF, SFF Candidate or null if provider not SFF or Candidate)",Text,8,22
+1,Provider_Information,2,22,Abuse Icon,Cited for abuse or neglect at harm level or above on survey cycle 1 (Scope/severity G or greater) or cited for abuse or neglect at potential harm level (Scope/Severity D or above) on both survey cycles 1 and 2.,Y/N,8,23
+1,Provider_Information,2,23,Most Recent Health Inspection More Than 2 Years Ago,Most recent survey occurred more than 2 years ago indicator,Y/N,9,2
+1,Provider_Information,2,24,Provider Changed Ownership in Last 12 Months,Facility Changed Ownership in Last 12 Months Indicator,Y/N,9,3
+1,Provider_Information,2,25,With a Resident and Family Council,"With a Resident and Family Council (Resident, Family, Both, None)",Text,9,4
+1,Provider_Information,2,26,Automatic Sprinkler Systems in All Required Areas,"Automatic Sprinkler Systems in All Required Areas (Yes, Partial, No, Data Not Available)",Text,9,5
+1,Provider_Information,2,27,Overall Rating,Overall Rating (1-5),Numeric,9,6
+1,Provider_Information,2,28,Overall Rating Footnote,Overall Rating Footnote,Numeric,9,7
+1,Provider_Information,2,29,Health Inspection Rating,Health Inspection Rating (1-5),Numeric,9,8
+1,Provider_Information,2,30,Health Inspection Rating Footnote,Health Inspection Rating Footnote,Numeric,9,9
+1,Provider_Information,2,31,QM Rating,Quality Measure (QM) Rating (1-5),Numeric,9,10
+1,Provider_Information,2,32,QM Rating Footnote,QM Rating Footnote,Numeric,9,11
+1,Provider_Information,2,33,Long-Stay QM Rating,Long-stay QM Rating (1-5),Numeric,9,12
+1,Provider_Information,2,34,Long-Stay QM Rating Footnote,Long-Stay QM Rating Footnote,Numeric,9,13
+1,Provider_Information,2,35,Short-Stay QM Rating,Short-Stay QM Rating (1-5),Numeric,9,14
+1,Provider_Information,2,36,Short-Stay QM Rating Footnote,Short-Stay QM Rating Footnote,Numeric,9,15
+1,Provider_Information,2,37,Staffing Rating,Staffing Rating (1-5),Numeric,9,16
+1,Provider_Information,2,38,Staffing Rating Footnote,Staffing Rating Footnote,Numeric,9,17
+1,Provider_Information,2,39,Reported Staffing Footnote,Reported Staffing Footnote,Numeric,9,18
+1,Provider_Information,2,40,Physical Therapist Staffing Footnote,Physical Therapy Staffing Footnote,Numeric,9,19
+1,Provider_Information,2,41,Reported Nurse Aide Staffing Hours per Resident per Day,Reported Nurse Aide Staffing - Hours per Resident per Day,Numeric,9,20
+1,Provider_Information,2,42,Reported LPN Staffing Hours per Resident per Day,Reported LPN Staffing - Hours per Resident per Day,Numeric,9,21
+1,Provider_Information,2,43,Reported RN Staffing Hours per Resident per Day,Reported RN Staffing - Hours per Resident per Day,Numeric,9,22
+1,Provider_Information,2,44,Reported Licensed Staffing Hours per Resident per Day,Reported Licensed Staffing - Hours per Resident per Day (RN + LPN),Numeric,9,23
+1,Provider_Information,2,45,Reported Total Nurse Staffing Hours per Resident per Day,Reported Total Nurse Staffing - Hours per Resident per Day (Aide+LPN+RN),Numeric,9,24
+1,Provider_Information,2,46,Total number of nurse staff hours per resident per day on the weekend,Total number of nurse staff hours on the weekend - Hours per resident per day,Numeric,10,2
+1,Provider_Information,2,47,Registered Nurse hours per resident per day on the weekend,Registered Nurse hours on the weekend - Hours per resident per day,Numeric,10,3
+1,Provider_Information,2,48,Reported Physical Therapist Staffing Hours per Resident Per Day,Reported Physical Therapy Staffing - Hours per Resident Per Day,Numeric,10,4
+1,Provider_Information,2,49,Total nursing staff turnover,Total nursing staff turnover,Numeric,10,5
+1,Provider_Information,2,50,Total nursing staff turnover footnote,Total nursing staff turnover footnote,Numeric,10,6
+1,Provider_Information,2,51,Registered Nurse turnover,Registered Nurse turnover,Numeric,10,7
+1,Provider_Information,2,52,Registered Nurse turnover footnote,Registered Nurse turnover footnote,Numeric,10,8
+1,Provider_Information,2,53,Number of administrators who have left the nursing home,Number of administrators who have left the nursing home,Numeric,10,9
+1,Provider_Information,2,54,Administrator turnover footnote,Administrator turnover footnote,Numeric,10,10
+1,Provider_Information,2,55,Nursing Case-Mix Index,Weighted Average Nursing Case-Mix Index,Numeric,10,11
+1,Provider_Information,2,56,Nursing Case-Mix Index Ratio,Weighted Average Nursing Case-Mix Index divided by National Weighted Average Nursing Case-Mix Index,Numeric,10,12
+1,Provider_Information,2,57,Case-Mix Nurse Aide Staffing Hours per Resident per Day,Case-Mix Nurse Aide Staffing - Hours per Resident per Day,Numeric,10,13
+1,Provider_Information,2,58,Case-Mix LPN Staffing Hours per Resident per Day,Case-Mix LPN Staffing - Hours per Resident per Day,Numeric,10,14
+1,Provider_Information,2,59,Case-Mix RN Staffing Hours per Resident per Day,Case-Mix RN Staffing - Hours per Resident per Day,Numeric,10,15
+1,Provider_Information,2,60,Case-Mix Total Nurse Staffing Hours per Resident per Day,Case-Mix Total Nurse Staffing - Hours per Resident per Day (Aide+LPN+RN),Numeric,10,16
+1,Provider_Information,2,61,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,Case-Mix Weekend Total Nurse Staffing – Hours per Resident per Day,Numeric,10,17
+1,Provider_Information,2,62,Adjusted Nurse Aide Staffing Hours per Resident per Day,Adjusted Nurse Aide Staffing - Hours per Resident per Day,Numeric,10,18
+1,Provider_Information,2,63,Adjusted LPN Staffing Hours per Resident per Day,Adjusted LPN Staffing - Hours per Resident per Day,Numeric,10,19
+1,Provider_Information,2,64,Adjusted RN Staffing Hours per Resident per Day,Adjusted RN Staffing - Hours per Resident per Day,Numeric,10,20
+1,Provider_Information,2,65,Adjusted Total Nurse Staffing Hours per Resident per Day,Adjusted Total Nurse Staffing - Hours per Resident per Day (Aide+LPN+RN),Numeric,11,2
+1,Provider_Information,2,66,Adjusted Weekend Total Nurse Staffing Hours per Resident per Day,Adjusted Weekend Total Nurse Staffing – Hours per Resident per Day,Numeric,11,3
+1,Provider_Information,2,67,Rating cycle 1 Standard Survey Health Date,"Date of Rating cycle 1 Standard Health Survey Date, which is the most recent health inspection See CMS 5- Star Technical Users' Guide for description of Rating cycles and Health Inspection Scoring",Date,11,4
+1,Provider_Information,2,68,Rating cycle 1 Total Number of Health Deficiencies,Total Number of Health Deficiencies in Rating cycle 1,Numeric,11,5
+1,Provider_Information,2,69,Rating cycle 1 Number of Standard Health Deficiencies,Number of Health Deficiencies from the Standard Survey During Rating cycle 1,Numeric,11,6
+1,Provider_Information,2,70,Rating cycle 1 Number of Complaint Health Deficiencies,Number of Health Deficiencies from Complaint Surveys during Rating cycle 1 for complaints,Numeric,11,7
+1,Provider_Information,2,71,Rating cycle 1 Health Deficiency Score,Rating cycle 1 - Health Deficiency Score,Numeric,11,8
+1,Provider_Information,2,72,Rating cycle 1 Number of Health Revisits,Number of Health Survey Repeat-Revisits for Rating cycle 1,Numeric,11,9
+1,Provider_Information,2,73,Rating cycle 1 Health Revisit Score,Points Associated with Health Survey Repeat Revisits for Rating cycle 1,Numeric,11,10
+1,Provider_Information,2,74,Rating cycle 1 Total Health Score,Rating cycle 1 - Total Health Inspection Score,Numeric,11,11
+1,Provider_Information,2,75,Rating cycle 2 Standard Health Survey Date,Date of Rating cycle 2 Standard Health Survey Date,Date,11,12
+1,Provider_Information,2,76,Rating cycle 2 Total Number of Health Deficiencies,Total Number of Health Deficiencies in Rating cycle 2 - See CMS 5-Star Technical Users' Guide for description of Rating cycles,Numeric,11,13
+1,Provider_Information,2,77,Rating cycle 2 Number of Standard Health Deficiencies,Number of Health Deficiencies from the Standard Survey during Rating cycle 2,Numeric,11,14
+1,Provider_Information,2,78,Rating cycle 2 Number of Complaint Health Deficiencies,Number of Health Deficiencies from Complaint Surveys during Rating cycle 2 for complaints,Numeric,11,15
+1,Provider_Information,2,79,Rating cycle 2 Health Deficiency Score,Rating cycle 2 - Health Deficiency Score,Numeric,11,16
+1,Provider_Information,2,80,Rating cycle 2 Number of Health Revisits,Number of Health Survey Repeat-Revisits for Rating cycle 2,Numeric,11,17
+1,Provider_Information,2,81,Rating cycle 2 Health Revisit Score,Points Associated with Health Survey Repeat Revisits for Rating cycle 2,Numeric,12,2
+1,Provider_Information,2,82,Rating cycle 2 Total Health Score,Rating cycle 2 - Total Health Inspection Score,Numeric,12,3
+1,Provider_Information,2,83,Rating cycle 3 Standard Health Survey Date,Date of Rating cycle 3 Standard Health Survey Date,Date,12,4
+1,Provider_Information,2,84,Rating cycle 3 Total Number of Health Deficiencies,Total Number of Health Deficiencies in Rating cycle 3 - See CMS 5-Star Technical Users' Guide for description of Rating cycles,Numeric,12,5
+1,Provider_Information,2,85,Rating cycle 3 Number of Standard Health Deficiencies,Number of Health Deficiencies from the Standard Survey during Rating cycle 3,Numeric,12,6
+1,Provider_Information,2,86,Rating cycle 3 Number of Complaint Health Deficiencies,Number of Health Deficiencies from Complaint Surveys during Rating cycle 3 for complaints,Numeric,12,7
+1,Provider_Information,2,87,Rating cycle 3 Health Deficiency Score,Rating cycle 3 - Health Deficiency Score,Numeric,12,8
+1,Provider_Information,2,88,Rating cycle 3 Number of Health Revisits,Number of Health Survey Repeat-Revisits for Rating cycle 3,Numeric,12,9
+1,Provider_Information,2,89,Rating cycle 3 Health Revisit Score,Points Associated with Health Survey Repeat Revisits for Rating cycle 3,Numeric,12,10
+1,Provider_Information,2,90,Rating cycle 3 Total Health Score,Rating cycle 3 - Total Health Inspection Score,Numeric,12,11
+1,Provider_Information,2,91,Total Weighted Health Survey Score,Total Weighted Health Survey Score for three cycles - See CMS 5-Star Technical Users' Guide for detailed explanation,Numeric,12,12
+1,Provider_Information,2,92,Number of Facility Reported Incidents,Number of times in the past 3 years that a facility- reported issue resulted in a citation,Numeric,12,13
+1,Provider_Information,2,93,Number of Substantiated Complaints,Number of Complaints in the past 3 years that resulted in a citation,Numeric,12,14
+1,Provider_Information,2,94,Number of citations from infection control inspections,Number of citations from infection control inspections in the past 3 years,Numeric,12,15
+1,Provider_Information,2,95,Number of Fines,Number of Fines,Numeric,12,16
+1,Provider_Information,2,96,Total Amount of Fines in Dollars,Total Amount of Fines in Dollars,Numeric,12,17
+1,Provider_Information,2,97,Number of Payment Denials,Number of Payment Denials,Numeric,12,18
+1,Provider_Information,2,98,Total Number of Penalties,Total Number of Penalties,Numeric,12,19
+1,Provider_Information,2,99,Location,"Location of facility (provider address, city, state, zip)",Text,12,20
+1,Provider_Information,2,100,Latitude,Latitude of facility address,Numeric,12,21
+1,Provider_Information,2,101,Longitude,Longitude of facility address,Numeric,12,22
+1,Provider_Information,2,102,Geocoding Footnote,Footnote for geocoding facility address,Numeric,13,2
+1,Provider_Information,2,103,Processing Date,Date the data were retrieved,Date,13,3
+2,State_US_Averages,3,1,State or Nation,State or Nation – two-character postal abbreviation for state or ‘NATION’,Text,13,2
+2,State_US_Averages,3,2,Cycle 1 Total Number of Health Deficiencies,Cycle 1 Number of Health Deficiencies,Numeric,13,3
+2,State_US_Averages,3,3,Cycle 1 Total Number of Fire Safety Deficiencies,Cycle 1 Number of Fire Safety and Emergency Preparedness Deficiencies,Numeric,13,4
+2,State_US_Averages,3,4,Cycle 2 Total Number of Health Deficiencies,Cycle 2 Number of Health Deficiencies,Numeric,13,5
+2,State_US_Averages,3,5,Cycle 2 Total Number of Fire Safety Deficiencies,Cycle 2 Number of Fire Safety and Emergency Preparedness Deficiencies,Numeric,13,6
+2,State_US_Averages,3,6,Cycle 3 Total Number of Health Deficiencies,Cycle 3 Number of Health Deficiencies,Numeric,13,7
+2,State_US_Averages,3,7,Cycle 3 Total Number of Fire Safety Deficiencies,Cycle 3 Number of Fire Safety and Emergency Preparedness Deficiencies,Numeric,13,8
+2,State_US_Averages,3,8,Average Number of Residents per Day,Average of daily census derived from MDS,Numeric,13,9
+2,State_US_Averages,3,9,Reported Nurse Aide Staffing Hours per Resident per Day,Reported Nurse Aide Staffing – Hours per Resident per Day,Numeric,13,10
+2,State_US_Averages,3,10,Reported LPN Staffing Hours per Resident per Day,Reported LPN Staffing – Hours per Resident per Day,Numeric,13,11
+2,State_US_Averages,3,11,Reported RN Staffing Hours per Resident per Day,Reported RN Staffing Hours per Resident per Day – US value calculated quarterly and used in calculation of adjusted staffing,Numeric,13,12
+2,State_US_Averages,3,12,Reported Licensed Staffing Hours per Resident per Day,Reported Licensed Staffing – Hours per Resident per Day,Numeric,13,13
+2,State_US_Averages,3,13,Reported Total Nurse Staffing Hours per Resident per Day,Reported Total Nurse Staffing Hours per Resident per Day – US value calculated quarterly and used in calculation of adjusted staffing,Numeric,13,14
+2,State_US_Averages,3,14,Total number of nurse staff hours per resident per day on the weekend,Total number of nurse staff hours on the weekend Hours per resident per day – US value calculated quarterly and used in calculation of adjusted staffing,Numeric,13,15
+2,State_US_Averages,3,15,Registered Nurse hours per resident per day on the weekend,Registered Nurse hours on the weekend – Hours per resident per day,Numeric,14,2
+2,State_US_Averages,3,16,Reported Physical Therapist Staffing Hours per Resident Per Day,Reported Physical Therapy Staffing – Hours per Resident Per Day,Numeric,14,3
+2,State_US_Averages,3,17,Total nursing staff turnover,Total nursing staff turnover,Numeric,14,4
+2,State_US_Averages,3,18,Registered Nurse turnover,Registered Nurse turnover,Numeric,14,5
+2,State_US_Averages,3,19,Number of administrators who have left the nursing home,Number of administrators who have left the nursing home,Numeric,14,6
+2,State_US_Averages,3,20,Nursing Case-Mix Index,Weighted Average Nursing Case-Mix Index – US value calculated quarterly and used in calculation of adjusted staffing,Numeric,14,7
+2,State_US_Averages,3,21,Case-Mix RN Staffing Hours per Resident per Day,Case-Mix RN Staffing Hours per Resident per Day – US value calculated quarterly and used in calculation of adjusted staffing,Numeric,14,8
+2,State_US_Averages,3,22,Case-Mix Total Nurse Staffing Hours per Resident per Day,Case-Mix Total Nurse Staffing Hours per Resident per Day- US value calculated quarterly and used in calculation of adjusted staffing,Numeric,14,9
+2,State_US_Averages,3,23,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day – US value calculated quarterly and used in calculation of adjusted staffing,Numeric,14,10
+2,State_US_Averages,3,24,Number of Fines,Number of Fines; state and US averages include 0s for providers with no fines,Numeric,14,11
+2,State_US_Averages,3,25,Fine Amount in Dollars,Fine Amount in Dollars; state and US averages include 0s for providers with no fines,Numeric,14,12
+2,State_US_Averages,3,26,Percentage of long stay residents whose need for help with daily activities has increased,Percentage of long stay residents whose need for help with daily activities has increased,Numeric,14,13
+2,State_US_Averages,3,27,Percentage of long stay residents who lose too much weight,Percentage of long stay residents who lose too much weight,Numeric,14,14
+2,State_US_Averages,3,28,Percentage of low risk long stay residents who lose control of their bowels or bladder,Percentage of low risk long stay residents who lose control of their bowels or bladder,Numeric,14,15
+2,State_US_Averages,3,29,Percentage of long stay residents with a catheter inserted and left in their bladder,Percentage of long stay residents with a catheter inserted and left in their bladder,Numeric,14,16
+2,State_US_Averages,3,30,Percentage of long stay residents with a urinary tract infection,Percentage of long stay residents with a urinary tract infection,Numeric,14,17
+2,State_US_Averages,3,31,Percentage of long stay residents who have depressive symptoms,Percentage of long stay residents who have depressive symptoms,Numeric,14,18
+2,State_US_Averages,3,32,Percentage of long stay residents who were physically restrained,Percentage of long stay residents who were physically restrained,Numeric,15,2
+2,State_US_Averages,3,33,Percentage of long stay residents experiencing one or more falls with major injury,Percentage of long stay residents experiencing one or more falls with major injury,Numeric,15,3
+2,State_US_Averages,3,34,Percentage of long stay residents assessed and appropriately given the pneumococcal vaccine,Percentage of long stay residents assessed and appropriately given the pneumococcal vaccine,Numeric,15,4
+2,State_US_Averages,3,35,Percentage of long stay residents who received an antipsychotic medication,Percentage of long stay residents who received an antipsychotic medication,Numeric,15,5
+2,State_US_Averages,3,36,Percentage of short stay residents assessed and appropriately given the pneumococcal vaccine,Percentage of short stay residents assessed and appropriately given the pneumococcal vaccine,Numeric,15,6
+2,State_US_Averages,3,37,Percentage of short stay residents who newly received an antipsychotic medication,Percentage of short stay residents who newly received an antipsychotic medication,Numeric,15,7
+2,State_US_Averages,3,38,Percentage of long stay residents whose ability to move independently worsened,Percentage of long stay residents whose ability to move independently worsened,Numeric,15,8
+2,State_US_Averages,3,39,Percentage of long stay residents who received an antianxiety or hypnotic medication,Percentage of long stay residents who received an antianxiety or hypnotic medication,Numeric,15,9
+2,State_US_Averages,3,40,Percentage of high risk long stay residents with pressure ulcers,Percentage of high risk long stay residents with pressure ulcers,Numeric,15,10
+2,State_US_Averages,3,41,Percentage of long stay residents assessed and appropriately given the seasonal influenza vaccine,Percentage of long stay residents assessed and appropriately given the seasonal influenza vaccine,Numeric,15,11
+2,State_US_Averages,3,42,Percentage of short stay residents who made improvements in function,Percentage of short stay residents who made improvements in function,Numeric,15,12
+2,State_US_Averages,3,43,Percentage of short stay residents who were assessed and appropriately given the seasonal influenza vaccine,Percentage of short stay residents who were assessed and appropriately given the seasonal influenza vaccine,Numeric,15,13
+2,State_US_Averages,3,44,Percentage of short stay residents who were rehospitalized after a nursing home admission,Percentage of short stay residents who were rehospitalized after a nursing home admission,Numeric,15,14
+2,State_US_Averages,3,45,Percentage of short stay residents who had an outpatient emergency department visit,Percentage of short stay residents who had an outpatient emergency department visit,Numeric,16,2
+2,State_US_Averages,3,46,Number of hospitalizations per 1000 long-stay resident days,Number of hospitalizations per 1000 long-stay resident days,Numeric,16,3
+2,State_US_Averages,3,47,Number of outpatient emergency department visits per 1000 long-stay resident days,Number of outpatient emergency department visits per 1000 long-stay resident days,Numeric,16,4
+2,State_US_Averages,3,48,Processing Date,Date the data were retrieved,Date,16,5
+3,Nursing_Home_Data_Collection_Intervals,4,1,Measure Code,Numeric code assigned to each quality measure (internal code for complaint intervals),Text,16,2
+3,Nursing_Home_Data_Collection_Intervals,4,2,Measure Description,Measure Description,Text,16,3
+3,Nursing_Home_Data_Collection_Intervals,4,3,Data Collection Period From Date,Data Collection Period From Date,Date,16,4
+3,Nursing_Home_Data_Collection_Intervals,4,4,Data Collection Period Through Date,Data Collection Period Through Date,Date,16,5
+3,Nursing_Home_Data_Collection_Intervals,4,5,Measure Date Range,Measure Date Range; allows for a gap in the data collection period,Text,16,6
+3,Nursing_Home_Data_Collection_Intervals,4,6,Processing Date,Date the data were retrieved,Date,16,7
+4,Inspection_Dates,5,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),16,2
+4,Inspection_Dates,5,2,Survey Date,Date of the Inspection,Date,16,3
+4,Inspection_Dates,5,3,Type of Survey,"Survey Type: Fire Safety Standard, Fire Safety Complaint, Health Inspection Standard, Health Inspection Complaint, Infection Control",Text,16,4
+4,Inspection_Dates,5,4,Survey Cycle,"The inspection cycle for the survey, with a value of 1,2, or 3 with 1 being most recent",Numeric,16,5
+4,Inspection_Dates,5,5,Processing Date,Date the data were retrieved,Date,16,6
+5,Fire_Safety_Deficiencies,6,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),17,2
+5,Fire_Safety_Deficiencies,6,2,Provider Name,Provider Name,Text,17,3
+5,Fire_Safety_Deficiencies,6,3,Provider Address,Provider Street Address,Text,17,4
+5,Fire_Safety_Deficiencies,6,4,City/Town,Provider City/Town,Text,17,5
+5,Fire_Safety_Deficiencies,6,5,State,Provider State – postal abbreviation,Text (2),17,6
+5,Fire_Safety_Deficiencies,6,6,ZIP Code,Provider Zip Code,Numeric,17,7
+5,Fire_Safety_Deficiencies,6,7,Survey Date,Survey Date,Date,17,8
+5,Fire_Safety_Deficiencies,6,8,Survey Type,Type of survey: Health or Fire Safety,Text,17,9
+5,Fire_Safety_Deficiencies,6,9,Deficiency Prefix,The alphabetic character that is assigned to a series of data tags that apply to a provider (K or E),Text (1),17,10
+5,Fire_Safety_Deficiencies,6,10,Deficiency Category,Category of Fire Safety Deficiency,Text,17,11
+5,Fire_Safety_Deficiencies,6,11,Deficiency Tag Number,Deficiency Tag Number,Numeric,17,12
+5,Fire_Safety_Deficiencies,6,12,Tag Version,"Indicates whether tag was cited before (old) or on/after (new) 7/5/2016; for a small number of life safety deficiencies (K tags), the same deficiency tag number has a different description in the two versions",Text,17,13
+5,Fire_Safety_Deficiencies,6,13,Deficiency Description,Text definition of deficiency,Text,17,14
+5,Fire_Safety_Deficiencies,6,14,Scope Severity Code,Indicates the level of harm to the resident(s) involved and the scope of the problem within the nursing home (B-L).,Text (1),17,15
+5,Fire_Safety_Deficiencies,6,15,Deficiency Corrected,"Indicates whether the deficiency has been corrected, a plan of correction has been devised, or the deficiency has yet to be corrected",Text,17,16
+5,Fire_Safety_Deficiencies,6,16,Correction Date,Date the deficiency was corrected,Date,17,17
+5,Fire_Safety_Deficiencies,6,17,Inspection Cycle,"The inspection cycle of deficiency, where 1 is the most recent cycle. Standard inspection cycles are counted sequentially into the past, complaint inspection cycles are counted annually into the past. If a deficiency is found on a co-occurring standard and complaint inspection, it is assigned to the standard cycle. Life Safety Deficiencies are not used in calculating the Health Inspection Rating",Numeric,17,18
+5,Fire_Safety_Deficiencies,6,18,Standard Deficiency,Indicates that the deficiency was found on a standard inspection,Y/N,17,19
+5,Fire_Safety_Deficiencies,6,19,Complaint Deficiency,Indicates that the deficiency was found on a complaint inspection,Y/N,17,20
+5,Fire_Safety_Deficiencies,6,20,Infection Control Inspection Deficiency,Indicates that the deficiency was found on an infection control inspection,Y/N,17,21
+5,Fire_Safety_Deficiencies,6,21,Citation under IDR,Indicates that the deficiency is under Informal Dispute Resolution (IDR),Y/N,17,22
+5,Fire_Safety_Deficiencies,6,22,Citation under IIDR,Indicates that the deficiency is under Independent Informal Dispute Resolution (IIDR),Y/N,18,2
+5,Fire_Safety_Deficiencies,6,23,Location,"Location of facility (provider address, city, state, zip)",Text,18,3
+5,Fire_Safety_Deficiencies,6,24,Processing Date,Date the data were retrieved,Date,18,4
+6,Health_Deficiencies,7,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),18,2
+6,Health_Deficiencies,7,2,Provider Name,Provider Name,Text,18,3
+6,Health_Deficiencies,7,3,Provider Address,Provider Street Address,Text,18,4
+6,Health_Deficiencies,7,4,City/Town,Provider City/Town,Text,18,5
+6,Health_Deficiencies,7,5,State,Provider State – postal abbreviation,Text (2),18,6
+6,Health_Deficiencies,7,6,ZIP Code,Provider Zip Code,Numeric,18,7
+6,Health_Deficiencies,7,7,Survey Date,Date of Health Inspection Survey,Date,18,8
+6,Health_Deficiencies,7,8,Survey Type,Type of survey: Health or Fire Safety,Text,18,9
+6,Health_Deficiencies,7,9,Deficiency Prefix,The alphabetic character that is assigned to a series of data tags that apply to a provider (F),Text (1),18,10
+6,Health_Deficiencies,7,10,Deficiency Category,Category of Health Deficiency,Text,18,11
+6,Health_Deficiencies,7,11,Deficiency Tag Number,Deficiency Tag Number,Numeric,18,12
+6,Health_Deficiencies,7,12,Deficiency Description,Text definition of deficiency,Text,18,13
+6,Health_Deficiencies,7,13,Scope Severity Code,Indicates the level of harm to the resident(s) involved and the scope of the problem within the nursing home.,Text (1),18,14
+6,Health_Deficiencies,7,14,Deficiency Corrected,"Indicates whether the deficiency has been corrected, a plan of correction has been devised, or the deficiency has yet to be corrected",Text,18,15
+6,Health_Deficiencies,7,15,Correction Date,Date the deficiency was corrected,Date,18,16
+6,Health_Deficiencies,7,16,Inspection Cycle,"The inspection cycle of deficiency for display on Nursing Home Compare, where 1 is the most recent cycle. Standard inspection cycles are counted sequentially into the past, complaint inspection cycles are counted annually into the past. If a deficiency is found on a co-occurring standard and complaint inspection, it is assigned to the standard cycle. Please refer to the 5-star Technical Users Guide for further information.",Numeric,18,17
+6,Health_Deficiencies,7,17,Standard Deficiency,Indicates that the deficiency was found on a standard inspection,Y/N,18,18
+6,Health_Deficiencies,7,18,Complaint Deficiency,Indicates that the deficiency was found on a complaint inspection,Y/N,19,2
+6,Health_Deficiencies,7,19,Infection Control Inspection Deficiency,Indicates that the deficiency was found on an infection control inspection,Y/N,19,3
+6,Health_Deficiencies,7,20,Citation under IDR,Indicates that the deficiency is under Informal Dispute Resolution (IDR),Y/N,19,4
+6,Health_Deficiencies,7,21,Citation under IIDR,Indicates that the deficiency is under Independent Informal Dispute Resolution (IIDR),Y/N,19,5
+6,Health_Deficiencies,7,22,Location,"Location of facility (provider address, city, state, zip)",Text,19,6
+6,Health_Deficiencies,7,23,Processing Date,Date the data were retrieved,Date,19,7
+7,Citation_Code_Look_up,8,1,Deficiency Prefix,"Deficiency Prefix (F, K, E)",Text (1),19,2
+7,Citation_Code_Look_up,8,2,Deficiency Tag Number,Deficiency Tag Number,Numeric,19,3
+7,Citation_Code_Look_up,8,3,Deficiency Prefix and Number,"Deficiency Prefix and Number (e.g., F-0880)",Text (6),19,4
+7,Citation_Code_Look_up,8,4,Deficiency Description,Deficiency Description,Text,19,5
+7,Citation_Code_Look_up,8,5,Deficiency Category,Category Description for Care Compare website,Text,19,6
+8,State_Level_Health_Inspection_Cut_Points,9,1,State,State postal abbreviation,Text (2),19,2
+8,State_Level_Health_Inspection_Cut_Points,9,2,5 Stars,Cut point range to obtain a 5-star health inspection score within a specific state,Text,19,3
+8,State_Level_Health_Inspection_Cut_Points,9,3,4 Stars,Cut point range to obtain a 4-star health inspection score within a specific state,Text,19,4
+8,State_Level_Health_Inspection_Cut_Points,9,4,3 Stars,Cut point range to obtain a 3-star health inspection score within a specific state,Text,19,5
+8,State_Level_Health_Inspection_Cut_Points,9,5,2 Stars,Cut point range to obtain a 2-star health inspection score within a specific state,Text,19,6
+8,State_Level_Health_Inspection_Cut_Points,9,6,1 Star,Cut point range to obtain a 1-star health inspection score within a specific state,Text,19,7
+9,Survey_Summary,10,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),19,2
+9,Survey_Summary,10,2,Provider Name,Provider Name,Text,19,3
+9,Survey_Summary,10,3,Provider Address,Provider Street Address,Text,20,2
+9,Survey_Summary,10,4,City/Town,Provider City/Town,Text,20,3
+9,Survey_Summary,10,5,State,Provider State – postal abbreviation,Text (2),20,4
+9,Survey_Summary,10,6,ZIP Code,Provider Zip Code,Numeric,20,5
+9,Survey_Summary,10,7,Inspection Cycle,"The inspection cycle of deficiency for display on Nursing Home Compare, where 1 is the most recent cycle. Values can be 1,2 or 3",Numeric,20,6
+9,Survey_Summary,10,8,Health Survey Date,Health Survey Date,Date,20,7
+9,Survey_Summary,10,9,Fire Safety Survey Date,Fire Safety Survey Date,Date,20,8
+9,Survey_Summary,10,10,Total Number of Health Deficiencies,Total Number of Health Deficiencies,Numeric,20,9
+9,Survey_Summary,10,11,Total Number of Fire Safety Deficiencies,Total Number of Fire Safety Deficiencies,Numeric,20,10
+9,Survey_Summary,10,12,"Count of Freedom from Abuse, Neglect, and Exploitation Deficiencies","Count of Freedom from Abuse, Neglect, and Exploitation Deficiencies",Numeric,20,11
+9,Survey_Summary,10,13,Count of Quality of Life and Care Deficiencies,Count of Quality of Life and Care Deficiencies,Numeric,20,12
+9,Survey_Summary,10,14,Count of Resident Assessment and Care Planning Deficiencies,Count of Resident Assessment and Care Planning Deficiencies,Numeric,20,13
+9,Survey_Summary,10,15,Count of Nursing and Physician Services Deficiencies,Count of Nursing and Physician Services Deficiencies,Numeric,20,14
+9,Survey_Summary,10,16,Count of Resident Rights Deficiencies,Count of Resident Rights Deficiencies,Numeric,20,15
+9,Survey_Summary,10,17,Count of Nutrition and Dietary Deficiencies,Count of Nutrition and Dietary Deficiencies,Numeric,20,16
+9,Survey_Summary,10,18,Count of Pharmacy Service Deficiencies,Count of Pharmacy Service Deficiencies,Numeric,20,17
+9,Survey_Summary,10,19,Count of Environmental Deficiencies,Count of Environmental Deficiencies,Numeric,20,18
+9,Survey_Summary,10,20,Count of Administration Deficiencies,Count of Administration Deficiencies,Numeric,20,19
+9,Survey_Summary,10,21,Count of Infection Control Deficiencies,Count of Infection Control Deficiencies,Numeric,20,20
+9,Survey_Summary,10,22,Count of Emergency Preparedness Deficiencies,Count of Emergency Preparedness Deficiencies,Numeric,20,21
+9,Survey_Summary,10,23,Count of Automatic Sprinkler Systems Deficiencies,Count of Automatic Sprinkler Systems Deficiencies,Numeric,20,22
+9,Survey_Summary,10,24,Count of Construction Deficiencies,Count of Construction Deficiencies,Numeric,20,23
+9,Survey_Summary,10,25,Count of Services Deficiencies,Count of Services Deficiencies,Numeric,20,24
+9,Survey_Summary,10,26,Count of Corridor Walls and Doors Deficiencies,Count of Corridor Walls and Doors Deficiencies,Numeric,20,25
+9,Survey_Summary,10,27,Count of Egress Deficiencies,Count of Egress Deficiencies,Numeric,20,26
+9,Survey_Summary,10,28,Count of Electrical Deficiencies,Count of Electrical Deficiencies,Numeric,20,27
+9,Survey_Summary,10,29,Count of Emergency Plans and Fire Drills Deficiencies,Count of Emergency Plans and Fire Drills Deficiencies,Numeric,21,2
+9,Survey_Summary,10,30,Count of Fire Alarm Systems Deficiencies,Count of Fire Alarm Systems Deficiencies,Numeric,21,3
+9,Survey_Summary,10,31,Count of Smoke Deficiencies,Count of Smoke Deficiencies,Numeric,21,4
+9,Survey_Summary,10,32,Count of Interior Deficiencies,Count of Interior Deficiencies,Numeric,21,5
+9,Survey_Summary,10,33,"Count of Gas, Vacuum, and Electrical Systems","Count of Gas, Vacuum, and Electrical Systems",Numeric,21,6
+9,Survey_Summary,10,34,Count of Hazardous Area Deficiencies,Count of Hazardous Area Deficiencies,Numeric,21,7
+9,Survey_Summary,10,35,Count of Illumination and Emergency Power Deficiencies,Count of Illumination and Emergency Power Deficiencies,Numeric,21,8
+9,Survey_Summary,10,36,Count of Laboratories Deficiencies,Count of Laboratories Deficiencies,Numeric,21,9
+9,Survey_Summary,10,37,Count of Medical Gases and Anesthetizing Areas Deficiencies,Count of Medical Gases and Anesthetizing Areas Deficiencies,Numeric,21,10
+9,Survey_Summary,10,38,Count of Smoking Regulations Deficiencies,Count of Smoking Regulations Deficiencies,Numeric,21,11
+9,Survey_Summary,10,39,Count of Miscellaneous Deficiencies,Count of Miscellaneous Deficiencies,Numeric,21,12
+9,Survey_Summary,10,40,Location,"Location of facility (provider address, city, state, zip)",Text,21,13
+9,Survey_Summary,10,41,Processing Date,Date the data were retrieved,Date,21,14
+10,MDS_Quality_Measures,11,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),21,2
+10,MDS_Quality_Measures,11,2,Provider Name,Provider Name,Text,21,3
+10,MDS_Quality_Measures,11,3,Provider Address,Provider Street Address,Text,21,4
+10,MDS_Quality_Measures,11,4,City/Town,Provider City/Town,Text,21,5
+10,MDS_Quality_Measures,11,5,State,Provider State – postal abbreviation,Text (2),21,6
+10,MDS_Quality_Measures,11,6,ZIP Code,Provider Zip Code,Numeric,21,7
+10,MDS_Quality_Measures,11,7,Measure Code,Numeric code assigned to each quality measure (###),Numeric,21,8
+10,MDS_Quality_Measures,11,8,Measure Description,Measure Description,Text,21,9
+10,MDS_Quality_Measures,11,9,Resident type,Identifies the measure as pertaining to either short-stay or long-stay stay residents,Text,21,10
+10,MDS_Quality_Measures,11,10,Q1 Measure Score,The value for the quality measure for quarter one,Numeric,21,11
+10,MDS_Quality_Measures,11,11,Footnote for Q1 Measure Score,Footnote for the quality measure for quarter one,Numeric,21,12
+10,MDS_Quality_Measures,11,12,Q2 Measure Score,The value for the quality measure for quarter two,Numeric,21,13
+10,MDS_Quality_Measures,11,13,Footnote for Q2 Measure Score,Footnote for the quality measure for quarter two,Numeric,21,14
+10,MDS_Quality_Measures,11,14,Q3 Measure Score,The value for the quality measure for quarter three,Numeric,22,2
+10,MDS_Quality_Measures,11,15,Footnote for Q3 Measure Score,Footnote for the quality measure for quarter three,Numeric,22,3
+10,MDS_Quality_Measures,11,16,Q4 Measure Score,The value for the quality measure for quarter four,Numeric,22,4
+10,MDS_Quality_Measures,11,17,Footnote for Q4 Measure Score,Footnote for the quality measure for quarter four,Numeric,22,5
+10,MDS_Quality_Measures,11,18,Four Quarter Average Score,The value for the four quarter average,Numeric,22,6
+10,MDS_Quality_Measures,11,19,Footnote for Four Quarter Average Score,Footnote for four quarter average score,Numeric,22,7
+10,MDS_Quality_Measures,11,20,Used in Quality Measure Five Star Rating,Identifies whether the quality measure is used in the calculation of the quality measure rating in the Five-Star Quality Rating System,Y/N,22,8
+10,MDS_Quality_Measures,11,21,Measure Period,Indicates the 4 Quarter range covered by the measures (format yyyyQq-yyyyQq),Text,22,9
+10,MDS_Quality_Measures,11,22,Location,"Location of facility (provider address, city, state, zip)",Text,22,10
+10,MDS_Quality_Measures,11,23,Processing Date,Date the data were retrieved,Date,22,11
+11,Medicare_Claims_Quality_Measures,12,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),22,2
+11,Medicare_Claims_Quality_Measures,12,2,Provider Name,Provider Name,Text,22,3
+11,Medicare_Claims_Quality_Measures,12,3,Provider Address,Provider Street Address,Text,22,4
+11,Medicare_Claims_Quality_Measures,12,4,City/Town,Provider City/Town,Text,22,5
+11,Medicare_Claims_Quality_Measures,12,5,State,Provider State – postal abbreviation,Text (2),22,6
+11,Medicare_Claims_Quality_Measures,12,6,ZIP Code,Provider Zip Code,Numeric,22,7
+11,Medicare_Claims_Quality_Measures,12,7,Measure Code,Numeric code assigned to each quality measure (###),Numeric,22,8
+11,Medicare_Claims_Quality_Measures,12,8,Measure Description,Measure Description,Text,22,9
+11,Medicare_Claims_Quality_Measures,12,9,Resident type,Identifies the measure as pertaining to either short-stay or long-stay stay residents,Text,22,10
+11,Medicare_Claims_Quality_Measures,12,10,Adjusted Score,The risk-adjusted value for the quality measure,Numeric,22,11
+11,Medicare_Claims_Quality_Measures,12,11,Observed Score,The observed value for the quality measure,Numeric,22,12
+11,Medicare_Claims_Quality_Measures,12,12,Expected Score,The expected value for the quality measure,Numeric,22,13
+11,Medicare_Claims_Quality_Measures,12,13,Footnote for the Measure Score,Footnote for the quality measure,Numeric,22,14
+11,Medicare_Claims_Quality_Measures,12,14,Used in Quality Measure Five Star Rating,Identifies whether the quality measure is used in the calculation of the quality measure rating in the Five-Star Quality Rating System,Y/N,22,15
+11,Medicare_Claims_Quality_Measures,12,15,Measure Period,Identifies the time period covered by the measure (format yyyymmdd – yyyymmdd),Text,23,2
+11,Medicare_Claims_Quality_Measures,12,16,Location,"Location of facility (provider address, city, state, zip)",Text,23,3
+11,Medicare_Claims_Quality_Measures,12,17,Processing Date,Date the data were retrieved,Date,23,4
+12,Ownership,13,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),23,2
+12,Ownership,13,2,Provider Name,Provider Name,Text,23,3
+12,Ownership,13,3,Provider Address,Provider Street Address,Text,23,4
+12,Ownership,13,4,City/Town,Provider City/Town,Text,23,5
+12,Ownership,13,5,State,Provider State – postal abbreviation,Text (2),23,6
+12,Ownership,13,6,ZIP Code,Provider Zip Code,Numeric,23,7
+12,Ownership,13,7,Role played by Owner or Manager in Facility,Role description; possible values are: 5% or greater direct ownership interest; 5% or greater indirect ownership interest; 5% OR GREATER MORTGAGE INTEREST; 5% OR GREATER SECURITY INTEREST; MANAGING EMPLOYEE; OFFICER; OPERATIONAL/MANAGERIAL CONTROL; PARTNERSHIP INTEREST,Text,23,8
+12,Ownership,13,8,Owner Type,Indicates if owner is an individual or organization (Individual or Organization),Text,23,9
+12,Ownership,13,9,Owner Name,Name of Owner,Text,23,10
+12,Ownership,13,10,Ownership Percentage,Ownership percentage – value provided only for owners with role description of “5% or greater direct ownership interest” or “5% or greater indirect ownership interest”,Text,23,11
+12,Ownership,13,11,Association Date,Date when given owner/manager became associated with provider in this role,Text,23,12
+12,Ownership,13,12,Location,"Location of facility (provider address, city, state, zip)",Text,23,13
+12,Ownership,13,13,Processing Date,Date the data were retrieved,Date,23,14
+13,Penalties,14,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),23,2
+13,Penalties,14,2,Provider Name,Provider Name,Text,23,3
+13,Penalties,14,3,Provider Address,Provider Street Address,Text,23,4
+13,Penalties,14,4,City/Town,Provider City/Town,Text,24,2
+13,Penalties,14,5,State,Provider State – postal abbreviation,Text (2),24,3
+13,Penalties,14,6,ZIP Code,Provider Zip Code,Numeric,24,4
+13,Penalties,14,7,Penalty Date,Date of inspection that triggered the penalty,Date,24,5
+13,Penalties,14,8,Penalty Type,Penalty type: Fine or Payment Denial,Text,24,6
+13,Penalties,14,9,Fine Amount,Fine amount in whole dollars,Numeric,24,7
+13,Penalties,14,10,Payment Denial Start Date,Date on which Medicare/Medicaid payment for new admissions was suspended,Date,24,8
+13,Penalties,14,11,Payment Denial Length in Days,Number of days for which Medicare/Medicaid payment was suspended,Numeric,24,9
+13,Penalties,14,12,Location,"Location of facility (provider address, city, state, zip)",Text,24,10
+13,Penalties,14,13,Processing Date,Date the data were retrieved,Date,24,11
+14,COVID_19_Vaccination_Rates_Provider_Data,15,1,CMS Certification Number (CCN),CMS Certification Number (CCN),Text (6),24,2
+14,COVID_19_Vaccination_Rates_Provider_Data,15,2,State,Provider State – postal abbreviation,Text (2),24,3
+14,COVID_19_Vaccination_Rates_Provider_Data,15,3,Percent of residents who are up-to-date on their vaccines,Percent of residents who are up-to-date on their vaccines,Numeric,24,4
+14,COVID_19_Vaccination_Rates_Provider_Data,15,4,Percent of staff who are up-to- date on their vaccines,Percent of staff who are up-to-date on their vaccines,Numeric,24,5
+14,COVID_19_Vaccination_Rates_Provider_Data,15,5,Date vaccination data last updated,Date vaccination data last updated,Date,24,6
+15,COVID_19_Vaccination_Rates_State_and_National_Averages,16,1,State,State – postal abbreviation or “US”,Text (2),24,2
+15,COVID_19_Vaccination_Rates_State_and_National_Averages,16,2,Percent of residents who are up-to-date on their vaccines,Percent of residents who are up-to-date on their vaccines,Numeric,24,3
+15,COVID_19_Vaccination_Rates_State_and_National_Averages,16,3,Percent of staff who are up-to- date on their vaccines,Percent of staff who are up-to-date on their vaccines,Numeric,24,4
+15,COVID_19_Vaccination_Rates_State_and_National_Averages,16,4,Date vaccination data last updated,Date vaccination data last updated,Date,24,5
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,1,CMS Certification Number (CCN),"The CMS certification number (CCN) is used to identify the facility listed. However, since this is the national data set, the CCN is listed as “Nation.”",Text (6),34,2
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,2,Measure Code,The measure code consists of the CMS ID (prefix) and the variable name (suffix) for the corresponding measure score. Example = S_038_02_NATL_OBS_RATE Prefix: S_038_02 Suffix: NATL_OBS_RATE See Table 22 for a complete listing of national data measure codes.,Text,34,3
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,3,Score,The measure score for the corresponding measure code.,Text,34,4
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,4,Footnote,"Indicates the relevant footnote. Currently, there are no footnotes related to the national data.",Numeric,34,5
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,5,Start Date,The start date of the reporting period for the corresponding measure code and score.,Date,34,6
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,6,End Date,The end date of the reporting period for the corresponding measure code and score.,Date,34,7
+16,Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data,20,7,Measure Date Range,"The start date through the end date of the reporting period(s) for the corresponding measure code and score. Note: Only reporting periods that are “split” are populated and represented by the use of a semicolon between the split periods (e.g., 04/01/2019-12/31/2019; 07/01/2020- 09/30/2021).",Text,35,2
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,1,CMS Certification Number (CCN),The CMS certification number (CCN) is used to identify the facility listed.,Text (6),35,2
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,2,Provider Name,Name of the facility.,Text,35,3
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,3,Address Line 1,The first line of the address of the facility.,Text,35,4
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,4,Address Line 2,The second line of the address of the facility. Note: This variable is only included in the Skilled Nursing Facility Quality Reporting Program – Swing Bed data.,Text,35,5
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,5,City/Town,The name of the city/town where the facility is located.,Text,35,6
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,6,State,The two-character postal code used to identify the state where the facility is located.,Text (2),35,7
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,7,ZIP Code,The five-digit postal ZIP code where the facility is located.,Numeric,35,8
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,8,County/Parish,The name of the county/parish where the facility is located.,Text,35,9
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,9,Telephone Number,The ten-digit telephone number of the facility. The format is (xxx) yyy-zzzz.,Text,35,10
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,10,CMS Region,"The CMS region where the facility is located. Below is a key to the location of the regional offices and the states covered by each CMS region: 1 = Boston: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, Vermont 2 = New York: New Jersey, New York, Puerto Rico, Virgin Islands 3 = Philadelphia: Delaware, District of Columbia, Maryland, Pennsylvania, Virginia, West Virginia 4 = Atlanta: Alabama, Florida, Georgia, Kentucky, Mississippi, North Carolina, South Carolina, Tennessee 5 = Chicago: Illinois, Indiana, Michigan, Minnesota, Ohio, Wisconsin 6 = Dallas: Arkansas, Louisiana, New Mexico, Oklahoma, Texas 7 = Kansas City: Iowa, Kansas, Missouri, Nebraska 8 = Denver: Colorado, Montana, North Dakota, South Dakota, Utah, Wyoming 9 = San Francisco: Arizona, California, Hawaii, Nevada, Pacific Territories 10 = Seattle: Alaska, Idaho, Oregon, Washington",Numeric,36,2
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,11,Measure Code,The measure code consists of the CMS ID (prefix) and the variable name (suffix) for the corresponding measure score. Example = S_038_02_ADJ_RATE Prefix: S_038_02 Suffix: ADJ_RATE See Table 23 for a complete listing of facility data measure codes.,Text,36,3
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,12,Score,The measure score for the corresponding measure code,Text,36,4
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,13,Footnote,"Indicates the relevant footnote(s). If there is more than one relevant footnote, the values are separated by commas (e.g., 9,13). See Table 17 for the definition of each footnote and Table 24 for more information on how each footnote is used for the SNF QRP measures.",Numeric,36,5
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,14,Start Date,The start date of the reporting period for the corresponding measure code and score.,Date,36,6
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,15,End Date,The end date of the reporting period for the corresponding measure code and score.,Date,36,7
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,16,Measure Date Range,"The start date through the end date of the reporting period(s) for the corresponding measure code and score. Note: Only reporting periods that are “split” are populated and represented by the use of a semicolon between the split periods (e.g., 04/01/2019-12/31/2019; 07/01/2020- 09/30/2021).",Text,37,2
+17,Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data,21,17,LOCATION1,The full facility address. Note: This variable is only included in the Skilled Nursing Facility Quality Reporting Program - Provider Data.,Text,37,3
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,1,CMS Certification Number (CCN),The CMS certification number (CCN) is used to identify the facility listed.,Text (6),35,2
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,2,Provider Name,Name of the facility.,Text,35,3
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,3,Address Line 1,The first line of the address of the facility.,Text,35,4
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,4,Address Line 2,The second line of the address of the facility. Note: This variable is only included in the Skilled Nursing Facility Quality Reporting Program – Swing Bed data.,Text,35,5
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,5,City/Town,The name of the city/town where the facility is located.,Text,35,6
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,6,State,The two-character postal code used to identify the state where the facility is located.,Text (2),35,7
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,7,ZIP Code,The five-digit postal ZIP code where the facility is located.,Numeric,35,8
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,8,County/Parish,The name of the county/parish where the facility is located.,Text,35,9
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,9,Telephone Number,The ten-digit telephone number of the facility. The format is (xxx) yyy-zzzz.,Text,35,10
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,10,CMS Region,"The CMS region where the facility is located. Below is a key to the location of the regional offices and the states covered by each CMS region: 1 = Boston: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, Vermont 2 = New York: New Jersey, New York, Puerto Rico, Virgin Islands 3 = Philadelphia: Delaware, District of Columbia, Maryland, Pennsylvania, Virginia, West Virginia 4 = Atlanta: Alabama, Florida, Georgia, Kentucky, Mississippi, North Carolina, South Carolina, Tennessee 5 = Chicago: Illinois, Indiana, Michigan, Minnesota, Ohio, Wisconsin 6 = Dallas: Arkansas, Louisiana, New Mexico, Oklahoma, Texas 7 = Kansas City: Iowa, Kansas, Missouri, Nebraska 8 = Denver: Colorado, Montana, North Dakota, South Dakota, Utah, Wyoming 9 = San Francisco: Arizona, California, Hawaii, Nevada, Pacific Territories 10 = Seattle: Alaska, Idaho, Oregon, Washington",Numeric,36,2
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,11,Measure Code,The measure code consists of the CMS ID (prefix) and the variable name (suffix) for the corresponding measure score. Example = S_038_02_ADJ_RATE Prefix: S_038_02 Suffix: ADJ_RATE See Table 23 for a complete listing of facility data measure codes.,Text,36,3
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,12,Score,The measure score for the corresponding measure code,Text,36,4
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,13,Footnote,"Indicates the relevant footnote(s). If there is more than one relevant footnote, the values are separated by commas (e.g., 9,13). See Table 17 for the definition of each footnote and Table 24 for more information on how each footnote is used for the SNF QRP measures.",Numeric,36,5
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,14,Start Date,The start date of the reporting period for the corresponding measure code and score.,Date,36,6
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,15,End Date,The end date of the reporting period for the corresponding measure code and score.,Date,36,7
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,16,Measure Date Range,"The start date through the end date of the reporting period(s) for the corresponding measure code and score. Note: Only reporting periods that are “split” are populated and represented by the use of a semicolon between the split periods (e.g., 04/01/2019-12/31/2019; 07/01/2020- 09/30/2021).",Text,37,2
+18,Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data,21,17,LOCATION1,The full facility address. Note: This variable is only included in the Skilled Nursing Facility Quality Reporting Program - Provider Data.,Text,37,3
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,1,SNF VBP Program Ranking,"A skilled nursing facility's (SNF's) national rank among eligible, included SNFs in the SNF VBP Program.",Text,46,2
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,2,Footnote -- SNF VBP Program Ranking,Footnote for the SNF VBP Program Ranking,Text,46,3
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,3,CMS Certification Number (CCN),Centers for Medicare & Medicaid Services (CMS) Certification Number (CCN),Text (6),46,4
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,4,Provider Name,Provider name,Text,46,5
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,5,Provider Address,Provider address,Text,46,6
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,6,City/Town,Provider city/town,Text,46,7
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,7,State,Provider state (2-digit postal code abbreviation),Text (2),46,8
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,8,ZIP Code,Provider ZIP code,Numeric,46,9
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,9,Baseline Period: FY 2019 Risk-Standardized Readmission Rate,"A SNF's rate of unplanned readmissions in the baseline period (FY 2019), adjusted for stay-level risk factors such as clinical characteristics and comorbidities.",Text,46,10
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,10,Footnote -- Baseline Period: FY 2019 Risk- Standardized Readmission Rate,Footnote for the Baseline Period: FY 2019 Risk- Standardized Readmission Rate,Text,46,11
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,11,Performance Period: FY 2022 Risk-Standardized Readmission Rate,"A SNF's rate of unplanned readmissions in the performance period (FY 2022), adjusted for stay-level risk factors such as clinical characteristics and comorbidities.",Numeric,46,12
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,12,Footnote -- Performance Period: FY 2022 Risk- Standardized Readmission Rate,Footnote for the Performance Period: FY 2022 Risk- Standardized Readmission Rate,Text,46,13
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,13,Achievement Score,"A measure of how well a SNF performed during the performance period (FY 2022) compared with national SNF performance during the baseline period (FY 2019). Scores range from 0 to 100, with higher scores indicating better performance.",Numeric,46,14
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,14,Footnote -- Achievement Score,Footnote for the Achievement score,Text,46,15
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,15,Improvement Score,"A measure of how much a SNF has improved from the baseline period (FY 2019) to the performance period (FY 2022). Scores range from 0 to 90, with higher scores indicating better performance.",Text,46,16
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,16,Footnote -- Improvement Score,Footnote for the Improvement score,Text,46,17
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,17,Performance Sore,"The higher of a SNF's achievement score and improvement score. Scores range from 0 to 100, with higher scores indicating better performance. CMS uses this score to calculate incentive payment multipliers for the SNF VBP Program.",Numeric,47,2
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,18,Footnote -- Performance Score,Footnote for the Performance score,Text,47,3
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,19,Incentive Payment Multiplier,"A multiplier assigned to a SNF based on its performance in the SNF VBP Program. When payments are made to a SNF's Medicare fee-for-service (FFS) Part A claims in FY 2024, CMS multiplies the SNF's adjusted federal per diem rate by this multiplier.",Numeric,47,4
+19,FY_2024_SNF_VBP_Facility_Level_Dataset,26,20,Footnote -- Incentive Payment Multiplier,Footnote for the Incentive Payment Multiplier,Text,47,5
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,1,Baseline Period: FY 2019 National Average Readmission Rate,The SNF VBP Program's national unadjusted rate of unplanned readmissions in the baseline period (FY 2019).,Numeric,47,2
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,2,Performance Period: FY 2022 National Average Readmission Rate,The SNF VBP Program's national unadjusted rate of unplanned readmissions in the performance period (FY 2022).,Numeric,47,3
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,3,FY 2024 Achievement Threshold,The 25th percentile of national SNF performance on the SNF 30-Day All-Cause Readmission Measure (SNFRM) during the baseline period (FY 2019). This value was previously published in the FY 2022 SNF Prospective Payment System (PPS) final rule (86 FR 42513).,Numeric,47,4
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,4,FY 2024 Benchmark,The mean of the top decile of national SNF performance on the SNFRM during the baseline period (FY 2019). This value was previously published in the FY 2022 SNF PPS final rule (86 FR 42513).,Numeric,47,5
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,5,Range of Performance Scores,The range of SNF VBP Program performance scores for the FY 2024 SNF VBP Program year.,Numeric range,47,6
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,6,Total Number of SNFs Receiving Value-Based Incentive Payments,The total number of SNFs receiving SNF VBP Program value-based incentive payments in FY 2024.,Numeric,47,7
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,7,Range of Incentive Payment Multipliers,The range of SNF VBP Program incentive payment multipliers for the FY 2024 SNF VBP Program year.,Numeric range,47,8
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,8,Range of Value-B ased Incentive Payments ($),The range of SNF VBP Program value-based incentive payments paid to SNFs in FY 2024.,Dollar range,48,2
+20,FY_2024_SNF_VBP_Aggregate_Performance,27,9,Total Amount of Value- Based Incentive Payments ($),The total amount of SNF VBP Program value-based incentive payments paid to SNFs in FY 2024.,Dollars,48,3

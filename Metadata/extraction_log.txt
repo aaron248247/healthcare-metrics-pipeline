@@ -1,0 +1,150 @@
+Page 1: 0 detected table(s)
+Page 2: 1 detected table(s)
+  Page 2, physical table 1: 'Introduction' [other]
+Page 3: 0 detected table(s)
+Page 4: 1 detected table(s)
+  Page 4, physical table 1: 'Table 1. List of Provider Data Catalog (PDC) Data Tables for Nursing Homes including rehab services' [dataset]
+    Ignore non-file listing page 4, row 2: ['Section I. Nursing Home including rehab services; Primary data files', '', '']
+Page 5: 1 detected table(s)
+  Page 5, physical table 1: 'Table 1. List of Provider Data Catalog (PDC) Data Tables for Nursing Homes including rehab services' [dataset]
+    Ignore non-file listing page 5, row 10: ['Section II. Skilled Nursing Facility Quality Reporting Program (SNF QRP)', '', '']
+Page 6: 1 detected table(s)
+  Page 6, physical table 1: 'Table 1. List of Provider Data Catalog (PDC) Data Tables for Nursing Homes including rehab services' [dataset]
+    Ignore non-file listing page 6, row 4: ['Section III. Skilled Nursing Facility Value Based Purchasing (SNF VBP) Program', '', '']
+Page 7: 1 detected table(s)
+  Page 7, physical table 1: 'Table 1. List of Provider Data Catalog (PDC) Data Tables for Nursing Homes including rehab services' [dataset]
+Page 8: 1 detected table(s)
+  Page 8, physical table 1: 'Table 2. Provider Information file variables' [columns]
+Page 9: 1 detected table(s)
+  Page 9, physical table 1: 'Table 2. Provider Information file variables' [columns]
+Page 10: 1 detected table(s)
+  Page 10, physical table 1: 'Table 2. Provider Information file variables' [columns]
+Page 11: 1 detected table(s)
+  Page 11, physical table 1: 'Table 2. Provider Information file variables' [columns]
+Page 12: 1 detected table(s)
+  Page 12, physical table 1: 'Table 2. Provider Information file variables' [columns]
+Page 13: 2 detected table(s)
+  Page 13, physical table 1: 'Table 2. Provider Information file variables' [columns]
+  Page 13, physical table 2: 'Table 3. State and US Averages file variables' [columns]
+Page 14: 1 detected table(s)
+  Page 14, physical table 1: 'Table 3. State and US Averages file variables' [columns]
+Page 15: 1 detected table(s)
+  Page 15, physical table 1: 'Table 3. State and US Averages file variables' [columns]
+Page 16: 3 detected table(s)
+  Page 16, physical table 1: 'Table 3. State and US Averages file variables' [columns]
+  Page 16, physical table 2: 'Table 4. Nursing Home Data Collection Intervals file variables' [columns]
+  Page 16, physical table 3: 'Table 5. Inspection Dates file variables' [columns]
+Page 17: 1 detected table(s)
+  Page 17, physical table 1: 'Table 6. Fire Safety Deficiencies file variables' [columns]
+Page 18: 2 detected table(s)
+  Page 18, physical table 1: 'Table 6. Fire Safety Deficiencies file variables' [columns]
+  Page 18, physical table 2: 'Table 7. Health Deficiencies file variables' [columns]
+Page 19: 4 detected table(s)
+  Page 19, physical table 1: 'Table 7. Health Deficiencies file variables' [columns]
+  Page 19, physical table 2: 'Table 8. Citation Code Look-up file variables' [columns]
+  Page 19, physical table 3: 'Table 9. State-Level Health Inspection Cut Points file variables' [columns]
+  Page 19, physical table 4: 'Table 10. Survey Summary file variables' [columns]
+Page 20: 1 detected table(s)
+  Page 20, physical table 1: 'Table 10. Survey Summary file variables' [columns]
+Page 21: 2 detected table(s)
+  Page 21, physical table 1: 'Table 10. Survey Summary file variables' [columns]
+  Page 21, physical table 2: 'Table 11.MDS Quality Measures file variables' [columns]
+Page 22: 2 detected table(s)
+  Page 22, physical table 1: 'Table 11.MDS Quality Measures file variables' [columns]
+  Page 22, physical table 2: 'Table 12. Medicare Claims Quality Measures file variables' [columns]
+Page 23: 3 detected table(s)
+  Page 23, physical table 1: 'Table 12. Medicare Claims Quality Measures file variables' [columns]
+  Page 23, physical table 2: 'Table 13. Ownership file variables' [columns]
+  Page 23, physical table 3: 'Table 14. Penalties file variables' [columns]
+Page 24: 3 detected table(s)
+  Page 24, physical table 1: 'Table 14. Penalties file variables' [columns]
+  Page 24, physical table 2: 'Table 15. COVID-19 Vaccination Rates - Provider Data file variables' [columns]
+  Page 24, physical table 3: 'Table 16. COVID-19 Vaccination Rates - State and National Averages file variables' [columns]
+Page 25: 1 detected table(s)
+  Page 25, physical table 1: 'Table 17. Footnote Codes used in Nursing Home data tables on PDC' [other]
+Page 26: 1 detected table(s)
+  Page 26, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 27: 1 detected table(s)
+  Page 27, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 28: 1 detected table(s)
+  Page 28, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 29: 1 detected table(s)
+  Page 29, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 30: 1 detected table(s)
+  Page 30, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 31: 1 detected table(s)
+  Page 31, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 32: 1 detected table(s)
+  Page 32, physical table 1: 'Table 18. Revisions to PDC Data Tables for Nursing Homes including rehab services' [other]
+Page 33: 0 detected table(s)
+Page 34: 2 detected table(s)
+  Page 34, physical table 1: 'Table 20. SNF QRP National Data file variables' [columns]
+  Page 34, physical table 2: 'Table 19: Acronym Index' [other]
+Page 35: 2 detected table(s)
+  Page 35, physical table 1: 'Table 20. SNF QRP National Data file variables' [columns]
+  Page 35, physical table 2: 'Table 21. SNF QRP Provider Data and Swing Bed file variables' [columns]
+Page 36: 1 detected table(s)
+  Page 36, physical table 1: 'Table 21. SNF QRP Provider Data and Swing Bed file variables' [columns]
+Page 37: 2 detected table(s)
+  Page 37, physical table 1: 'Table 21. SNF QRP Provider Data and Swing Bed file variables' [columns]
+  Page 37, physical table 2: 'Table 22: National Data Measure Codes' [other]
+Page 38: 1 detected table(s)
+  Page 38, physical table 1: 'Table 22: National Data Measure Codes' [other]
+Page 39: 1 detected table(s)
+  Page 39, physical table 1: 'Table 23: Provider Data Measure Codes' [other]
+Page 40: 2 detected table(s)
+  Page 40, physical table 1: 'Table 23: Provider Data Measure Codes' [other]
+  Page 40, physical table 2: 'Table 24: Additional information on footnote usage for SNF QRP measures' [other]
+Page 41: 1 detected table(s)
+  Page 41, physical table 1: 'Table 24: Additional information on footnote usage for SNF QRP measures' [other]
+Page 42: 1 detected table(s)
+  Page 42, physical table 1: 'Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes' [other]
+Page 43: 1 detected table(s)
+  Page 43, physical table 1: 'Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes' [other]
+Page 44: 1 detected table(s)
+  Page 44, physical table 1: 'Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes' [other]
+Page 45: 1 detected table(s)
+  Page 45, physical table 1: 'Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes' [other]
+Page 46: 1 detected table(s)
+  Page 46, physical table 1: 'Table 26. FY 2024 SNF VBP Facility-Level Dataset variables' [columns]
+Page 47: 2 detected table(s)
+  Page 47, physical table 1: 'Table 26. FY 2024 SNF VBP Facility-Level Dataset variables' [columns]
+  Page 47, physical table 2: 'Table 27. FY 2024 SNF VBP Aggregate Performance Dataset variables' [columns]
+Page 48: 1 detected table(s)
+  Page 48, physical table 1: 'Table 27. FY 2024 SNF VBP Aggregate Performance Dataset variables' [columns]
+
+SUMMARY
+{
+  "source_pdf": "C:\\Users\\aaron\\DataEngAca\\Healthcare_Metrics_Project\\Import\\NH_Data_Dictionary.pdf",
+  "generated_utc": "2026-11-17T23:27:41.820913+00:00",
+  "datasets": 20,
+  "definition_sections": 19,
+  "column_records": 406,
+  "definition_counts": {
+    "2": 103,
+    "3": 48,
+    "4": 6,
+    "5": 5,
+    "6": 24,
+    "7": 23,
+    "8": 5,
+    "9": 6,
+    "10": 41,
+    "11": 23,
+    "12": 17,
+    "13": 13,
+    "14": 13,
+    "15": 5,
+    "16": 4,
+    "20": 7,
+    "21": 17,
+    "26": 20,
+    "27": 9
+  },
+  "pages": 48,
+  "physical_tables": 63,
+  "other_tables": 20,
+  "dataset_table_parts": 4,
+  "column_table_parts": 39,
+  "review_note": "All dataset-to-section assignments require review; verify columns against actual CSV headers."
+}

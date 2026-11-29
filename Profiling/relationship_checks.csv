@@ -1,0 +1,23 @@
+﻿relationship,child_rows,orphan_rows,orphan_pct,child_keys,orphan_keys,parent_keys,status,orphan_examples
+Inspection_Dates(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),159723,0,0.0,14814,0,14814,OK,
+Fire_Safety_Deficiencies(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),200003,0,0.0,14019,0,14814,OK,
+Health_Deficiencies(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),402424,0,0.0,14719,0,14814,OK,
+Survey_Summary(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),44243,0,0.0,14814,0,14814,OK,
+MDS_Quality_Measures(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),266652,0,0.0,14814,0,14814,OK,
+Medicare_Claims_Quality_Measures(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),59256,0,0.0,14814,0,14814,OK,
+Ownership(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),145354,0,0.0,14814,0,14814,OK,
+Penalties(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),28505,0,0.0,9255,0,14814,OK,
+COVID_19_Vaccination_Rates_Provider_Data(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),14814,0,0.0,14814,0,14814,OK,
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),711072,0,0.0,14814,0,14814,OK,
+Skilled_Nursing_Facility_Quality_Reporting_Program_Swing_Beds_Provider_Data(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),38064,38064,100.0,793,793,14814,ORPHANS,010007 | 010120 | 010158 | 030062 | 050464
+FY_2024_SNF_VBP_Facility_Level_Dataset(CMS Certification Number (CCN)) -> Provider_Information(CMS Certification Number (CCN)),10858,170,1.57,10858,170,14814,ORPHANS,010007 | 010158 | 075013 | 155145 | 155853
+"Health_Deficiencies(Deficiency Prefix, Deficiency Tag Number) -> Citation_Code_Look_up(Deficiency Prefix, Deficiency Tag Number)",402424,0,0.0,342,0,641,OK,
+"Fire_Safety_Deficiencies(Deficiency Prefix, Deficiency Tag Number) -> Citation_Code_Look_up(Deficiency Prefix, Deficiency Tag Number)",200003,8516,4.26,166,6,641,ORPHANS,"('K', '131') | ('K', '132') | ('K', '161') | ('K', '211') | ('K', '133')"
+"Health_Deficiencies(CMS Certification Number (CCN), Survey Date) -> Inspection_Dates(CMS Certification Number (CCN), Survey Date)",402424,0,0.0,87651,0,132187,OK,
+"Fire_Safety_Deficiencies(CMS Certification Number (CCN), Survey Date) -> Inspection_Dates(CMS Certification Number (CCN), Survey Date)",200003,0,0.0,36934,0,132187,OK,
+"Penalties(CMS Certification Number (CCN), Penalty Date) -> Inspection_Dates(CMS Certification Number (CCN), Survey Date)",28505,11967,41.98,25630,11920,132187,ORPHANS,"('015123', '2022-01-24') | ('015151', '2022-01-17') | ('015175', '2023-09-05') | ('015175', '2023-09-11') | ('015175', '2023-10-02')"
+MDS_Quality_Measures(Measure Code) -> Nursing_Home_Data_Collection_Intervals(Measure Code),266652,0,0.0,18,0,45,OK,
+Medicare_Claims_Quality_Measures(Measure Code) -> Nursing_Home_Data_Collection_Intervals(Measure Code),59256,0,0.0,4,0,45,OK,
+Provider_Information(State) -> State_US_Averages(State or Nation),14814,0,0.0,53,0,54,OK,
+Provider_Information(State) -> State_Level_Health_Inspection_Cut_Points(State),14814,0,0.0,53,0,53,OK,
+Provider_Information(State) -> COVID_19_Vaccination_Rates_State_and_National_Averages(State),14814,0,0.0,53,0,54,OK,
