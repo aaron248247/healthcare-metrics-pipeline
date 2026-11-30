@@ -6,19 +6,31 @@ with source as (
 
 ),
 
+latest_version as (
+
+    -- A re-issued file lands in RAW beside the original (versioned S3 name).
+    -- Keep only the newest-loaded file per snapshot; older versions stay in RAW for audit.
+    select * from source
+    qualify _source_file = first_value(_source_file) over (
+        partition by regexp_substr(_source_file, 'snapshot=([^/]+)', 1, 1, 'e')
+        order by _loaded_at desc, _source_file desc
+    )
+
+),
+
 renamed as (
 
     select
         {{ clean_text('"CMS Certification Number (CCN)"') }} as ccn,
         {{ clean_date('"Survey Date"') }} as survey_date,
         {{ clean_text('"Type of Survey"') }} as type_of_survey,
-        {{ clean_text('"Survey Cycle"') }} as survey_cycle,
+        {{ clean_number('"Survey Cycle"') }} as survey_cycle,
         {{ clean_date('"Processing Date"') }} as processing_date,
         regexp_substr(_source_file, 'snapshot=([^/]+)', 1, 1, 'e') as snapshot,
         _source_file,
         _row_number,
         _loaded_at
-    from source
+    from latest_version
 
 )
 

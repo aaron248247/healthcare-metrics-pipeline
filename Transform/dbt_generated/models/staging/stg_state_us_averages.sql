@@ -6,16 +6,28 @@ with source as (
 
 ),
 
+latest_version as (
+
+    -- A re-issued file lands in RAW beside the original (versioned S3 name).
+    -- Keep only the newest-loaded file per snapshot; older versions stay in RAW for audit.
+    select * from source
+    qualify _source_file = first_value(_source_file) over (
+        partition by regexp_substr(_source_file, 'snapshot=([^/]+)', 1, 1, 'e')
+        order by _loaded_at desc, _source_file desc
+    )
+
+),
+
 renamed as (
 
     select
         {{ clean_text('"State or Nation"') }} as state_or_nation,
-        {{ clean_text('"Cycle 1 Total Number of Health Deficiencies"') }} as cycle_1_total_number_of_health_deficiencies,
-        {{ clean_text('"Cycle 1 Total Number of Fire Safety Deficiencies"') }} as cycle_1_total_number_of_fire_safety_deficiencies,
-        {{ clean_text('"Cycle 2 Total Number of Health Deficiencies"') }} as cycle_2_total_number_of_health_deficiencies,
-        {{ clean_text('"Cycle 2 Total Number of Fire Safety Deficiencies"') }} as cycle_2_total_number_of_fire_safety_deficiencies,
-        {{ clean_text('"Cycle 3 Total Number of Health Deficiencies"') }} as cycle_3_total_number_of_health_deficiencies,
-        {{ clean_text('"Cycle 3 Total Number of Fire Safety Deficiencies"') }} as cycle_3_total_number_of_fire_safety_deficiencies,
+        {{ clean_number('"Cycle 1 Total Number of Health Deficiencies"') }} as cycle_1_total_number_of_health_deficiencies,
+        {{ clean_number('"Cycle 1 Total Number of Fire Safety Deficiencies"') }} as cycle_1_total_number_of_fire_safety_deficiencies,
+        {{ clean_number('"Cycle 2 Total Number of Health Deficiencies"') }} as cycle_2_total_number_of_health_deficiencies,
+        {{ clean_number('"Cycle 2 Total Number of Fire Safety Deficiencies"') }} as cycle_2_total_number_of_fire_safety_deficiencies,
+        {{ clean_number('"Cycle 3 Total Number of Health Deficiencies"') }} as cycle_3_total_number_of_health_deficiencies,
+        {{ clean_number('"Cycle 3 Total Number of Fire Safety Deficiencies"') }} as cycle_3_total_number_of_fire_safety_deficiencies,
         {{ clean_number('"Average Number of Residents per Day"') }} as average_number_of_residents_per_day,
         {{ clean_number('"Reported Nurse Aide Staffing Hours per Resident per Day"') }} as reported_nurse_aide_staffing_hours_per_resident_per_day,
         {{ clean_number('"Reported LPN Staffing Hours per Resident per Day"') }} as reported_lpn_staffing_hours_per_resident_per_day,
@@ -61,7 +73,7 @@ renamed as (
         _source_file,
         _row_number,
         _loaded_at
-    from source
+    from latest_version
 
 )
 

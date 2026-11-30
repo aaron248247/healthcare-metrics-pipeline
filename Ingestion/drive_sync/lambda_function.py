@@ -2,8 +2,12 @@
 drive_sync -- copy new or changed CMS Nursing Home CSVs from a Google Drive folder to S3.
 
 Runs daily (EventBridge Scheduler). For every CSV in the Drive folder:
-  1. map the file name to a dataset + snapshot  -> target key raw/source=cms_nh/dataset=<d>/snapshot=<s>/<file>
-  2. skip it if that S3 object already exists with the same Drive md5 (stored as object metadata)
+  1. map the file name to a dataset + snapshot  -> versioned key
+        raw/source=cms_nh/dataset=<d>/snapshot=<s>/<stem>__<md5[:8]>.csv
+     The md5 suffix makes every file version its own S3 object: raw/ is never overwritten.
+     A re-issued file with the same name but new contents lands beside the original.
+  2. skip it if that exact version is already in S3 (or, for files landed before versioned
+     names were introduced, if the old un-suffixed key holds the same Drive md5)
   3. otherwise stream it Drive -> S3 (multipart, never held in memory), checking on the way:
        - the header row matches the dataset's contract (contracts.json)
        - the bytes' md5 matches Drive's md5Checksum
@@ -91,8 +95,13 @@ def classify(file_name: str) -> tuple[str, str] | None:
     return None
 
 
-def raw_key(dataset: str, snapshot: str, file_name: str) -> str:
-    return f"{RAW_PREFIX}/dataset={dataset}/snapshot={snapshot}/{file_name}"
+def raw_key(dataset: str, snapshot: str, file_name: str, md5: str | None = None) -> str:
+    """Versioned key: <stem>__<first 8 of md5><ext>. Without md5, the legacy un-suffixed key."""
+    folder = f"{RAW_PREFIX}/dataset={dataset}/snapshot={snapshot}"
+    if not md5:
+        return f"{folder}/{file_name}"
+    stem, dot, ext = file_name.rpartition(".")
+    return f"{folder}/{stem}__{md5[:8]}{dot}{ext}" if dot else f"{folder}/{file_name}__{md5[:8]}"
 
 
 def normalise(cols: list[str]) -> list[str]:
@@ -259,10 +268,13 @@ def handler(event, context, session=None, s3=None):
                 results.append({**rec, "status": "QUARANTINED", "reason": "unknown name"})
                 continue
             dataset, snapshot = cls
-            key = raw_key(dataset, snapshot, f["name"])
+            md5 = f.get("md5Checksum")
+            key = raw_key(dataset, snapshot, f["name"], md5)
+            legacy_key = raw_key(dataset, snapshot, f["name"])
             rec.update(dataset=dataset, snapshot=snapshot, key=key)
 
-            if f.get("md5Checksum") and existing_md5(s3, bucket, key) == f["md5Checksum"]:
+            # Already landed? This exact version, or the same content under the pre-versioning name.
+            if md5 and (existing_md5(s3, bucket, key) == md5 or existing_md5(s3, bucket, legacy_key) == md5):
                 results.append({**rec, "status": "SKIPPED"})
                 continue
 

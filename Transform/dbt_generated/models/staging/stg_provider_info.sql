@@ -6,6 +6,18 @@ with source as (
 
 ),
 
+latest_version as (
+
+    -- A re-issued file lands in RAW beside the original (versioned S3 name).
+    -- Keep only the newest-loaded file per snapshot; older versions stay in RAW for audit.
+    select * from source
+    qualify _source_file = first_value(_source_file) over (
+        partition by regexp_substr(_source_file, 'snapshot=([^/]+)', 1, 1, 'e')
+        order by _loaded_at desc, _source_file desc
+    )
+
+),
+
 renamed as (
 
     select
@@ -75,30 +87,30 @@ renamed as (
         {{ clean_number('"Adjusted RN Staffing Hours per Resident per Day"') }} as adjusted_rn_staffing_hours_per_resident_per_day,
         {{ clean_number('"Adjusted Total Nurse Staffing Hours per Resident per Day"') }} as adjusted_total_nurse_staffing_hours_per_resident_per_day,
         {{ clean_number('"Adjusted Weekend Total Nurse Staffing Hours per Resident per Day"') }} as adjusted_weekend_total_nurse_staffing_hours_per_resident_per_day,
-        {{ clean_text('"Rating Cycle 1 Standard Survey Health Date"') }} as rating_cycle_1_standard_survey_health_date,
-        {{ clean_text('"Rating Cycle 1 Total Number of Health Deficiencies"') }} as rating_cycle_1_total_number_of_health_deficiencies,
-        {{ clean_text('"Rating Cycle 1 Number of Standard Health Deficiencies"') }} as rating_cycle_1_number_of_standard_health_deficiencies,
-        {{ clean_text('"Rating Cycle 1 Number of Complaint Health Deficiencies"') }} as rating_cycle_1_number_of_complaint_health_deficiencies,
-        {{ clean_text('"Rating Cycle 1 Health Deficiency Score"') }} as rating_cycle_1_health_deficiency_score,
-        {{ clean_text('"Rating Cycle 1 Number of Health Revisits"') }} as rating_cycle_1_number_of_health_revisits,
-        {{ clean_text('"Rating Cycle 1 Health Revisit Score"') }} as rating_cycle_1_health_revisit_score,
-        {{ clean_text('"Rating Cycle 1 Total Health Score"') }} as rating_cycle_1_total_health_score,
-        {{ clean_text('"Rating Cycle 2 Standard Health Survey Date"') }} as rating_cycle_2_standard_health_survey_date,
-        {{ clean_text('"Rating Cycle 2 Total Number of Health Deficiencies"') }} as rating_cycle_2_total_number_of_health_deficiencies,
-        {{ clean_text('"Rating Cycle 2 Number of Standard Health Deficiencies"') }} as rating_cycle_2_number_of_standard_health_deficiencies,
-        {{ clean_text('"Rating Cycle 2 Number of Complaint Health Deficiencies"') }} as rating_cycle_2_number_of_complaint_health_deficiencies,
-        {{ clean_text('"Rating Cycle 2 Health Deficiency Score"') }} as rating_cycle_2_health_deficiency_score,
-        {{ clean_text('"Rating Cycle 2 Number of Health Revisits"') }} as rating_cycle_2_number_of_health_revisits,
-        {{ clean_text('"Rating Cycle 2 Health Revisit Score"') }} as rating_cycle_2_health_revisit_score,
-        {{ clean_text('"Rating Cycle 2 Total Health Score"') }} as rating_cycle_2_total_health_score,
-        {{ clean_text('"Rating Cycle 3 Standard Health Survey Date"') }} as rating_cycle_3_standard_health_survey_date,
-        {{ clean_text('"Rating Cycle 3 Total Number of Health Deficiencies"') }} as rating_cycle_3_total_number_of_health_deficiencies,
-        {{ clean_text('"Rating Cycle 3 Number of Standard Health Deficiencies"') }} as rating_cycle_3_number_of_standard_health_deficiencies,
-        {{ clean_text('"Rating Cycle 3 Number of Complaint Health Deficiencies"') }} as rating_cycle_3_number_of_complaint_health_deficiencies,
-        {{ clean_text('"Rating Cycle 3 Health Deficiency Score"') }} as rating_cycle_3_health_deficiency_score,
-        {{ clean_text('"Rating Cycle 3 Number of Health Revisits"') }} as rating_cycle_3_number_of_health_revisits,
-        {{ clean_text('"Rating Cycle 3 Health Revisit Score"') }} as rating_cycle_3_health_revisit_score,
-        {{ clean_text('"Rating Cycle 3 Total Health Score"') }} as rating_cycle_3_total_health_score,
+        {{ clean_date('"Rating Cycle 1 Standard Survey Health Date"') }} as rating_cycle_1_standard_survey_health_date,
+        {{ clean_number('"Rating Cycle 1 Total Number of Health Deficiencies"') }} as rating_cycle_1_total_number_of_health_deficiencies,
+        {{ clean_number('"Rating Cycle 1 Number of Standard Health Deficiencies"') }} as rating_cycle_1_number_of_standard_health_deficiencies,
+        {{ clean_number('"Rating Cycle 1 Number of Complaint Health Deficiencies"') }} as rating_cycle_1_number_of_complaint_health_deficiencies,
+        {{ clean_number('"Rating Cycle 1 Health Deficiency Score"') }} as rating_cycle_1_health_deficiency_score,
+        {{ clean_number('"Rating Cycle 1 Number of Health Revisits"') }} as rating_cycle_1_number_of_health_revisits,
+        {{ clean_number('"Rating Cycle 1 Health Revisit Score"') }} as rating_cycle_1_health_revisit_score,
+        {{ clean_number('"Rating Cycle 1 Total Health Score"') }} as rating_cycle_1_total_health_score,
+        {{ clean_date('"Rating Cycle 2 Standard Health Survey Date"') }} as rating_cycle_2_standard_health_survey_date,
+        {{ clean_number('"Rating Cycle 2 Total Number of Health Deficiencies"') }} as rating_cycle_2_total_number_of_health_deficiencies,
+        {{ clean_number('"Rating Cycle 2 Number of Standard Health Deficiencies"') }} as rating_cycle_2_number_of_standard_health_deficiencies,
+        {{ clean_number('"Rating Cycle 2 Number of Complaint Health Deficiencies"') }} as rating_cycle_2_number_of_complaint_health_deficiencies,
+        {{ clean_number('"Rating Cycle 2 Health Deficiency Score"') }} as rating_cycle_2_health_deficiency_score,
+        {{ clean_number('"Rating Cycle 2 Number of Health Revisits"') }} as rating_cycle_2_number_of_health_revisits,
+        {{ clean_number('"Rating Cycle 2 Health Revisit Score"') }} as rating_cycle_2_health_revisit_score,
+        {{ clean_number('"Rating Cycle 2 Total Health Score"') }} as rating_cycle_2_total_health_score,
+        {{ clean_date('"Rating Cycle 3 Standard Health Survey Date"') }} as rating_cycle_3_standard_health_survey_date,
+        {{ clean_number('"Rating Cycle 3 Total Number of Health Deficiencies"') }} as rating_cycle_3_total_number_of_health_deficiencies,
+        {{ clean_number('"Rating Cycle 3 Number of Standard Health Deficiencies"') }} as rating_cycle_3_number_of_standard_health_deficiencies,
+        {{ clean_number('"Rating Cycle 3 Number of Complaint Health Deficiencies"') }} as rating_cycle_3_number_of_complaint_health_deficiencies,
+        {{ clean_number('"Rating Cycle 3 Health Deficiency Score"') }} as rating_cycle_3_health_deficiency_score,
+        {{ clean_number('"Rating Cycle 3 Number of Health Revisits"') }} as rating_cycle_3_number_of_health_revisits,
+        {{ clean_number('"Rating Cycle 3 Health Revisit Score"') }} as rating_cycle_3_health_revisit_score,
+        {{ clean_number('"Rating Cycle 3 Total Health Score"') }} as rating_cycle_3_total_health_score,
         {{ clean_number('"Total Weighted Health Survey Score"') }} as total_weighted_health_survey_score,
         {{ clean_number('"Number of Facility Reported Incidents"') }} as number_of_facility_reported_incidents,
         {{ clean_number('"Number of Substantiated Complaints"') }} as number_of_substantiated_complaints,
@@ -116,7 +128,7 @@ renamed as (
         _source_file,
         _row_number,
         _loaded_at
-    from source
+    from latest_version
 
 )
 
