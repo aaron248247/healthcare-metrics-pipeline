@@ -1,0 +1,149 @@
+version: 2
+
+# Grains come from the EDA profile. Every grain includes snapshot,
+# because RAW stacks one full copy of each dataset per monthly release.
+# (dbt 1.9 syntax: test arguments sit directly under the test name.)
+
+models:
+  # ---------- facility (CCN) grain ----------
+  - name: stg_provider_info
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, snapshot]
+    columns:
+      - name: ccn
+        data_tests: [not_null]
+
+  - name: stg_covid_vax_provider
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, snapshot]
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships: {to: ref('stg_provider_info'), field: ccn}
+
+  - name: stg_snf_vbp_facility
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, snapshot]
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships:                      # EDA: 170 CCNs (1.6%) not in provider info
+              to: ref('stg_provider_info')
+              field: ccn
+              config: {severity: warn}
+
+  # ---------- events ----------
+  - name: stg_survey_dates
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, survey_date, type_of_survey, snapshot]
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships: {to: ref('stg_provider_info'), field: ccn}
+
+  - name: stg_health_citations
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, survey_date, deficiency_prefix, deficiency_tag_number,
+                                   standard_deficiency, complaint_deficiency, snapshot]
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships: {to: ref('stg_provider_info'), field: ccn}
+      - name: deficiency_tag_number
+        data_tests:
+          - relationships: {to: ref('stg_citation_descriptions'), field: deficiency_tag_number}
+
+  - name: stg_fire_safety_citations
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, survey_date, deficiency_prefix, deficiency_tag_number,
+                                   standard_deficiency, complaint_deficiency, snapshot]
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships: {to: ref('stg_provider_info'), field: ccn}
+      - name: deficiency_tag_number
+        data_tests:
+          - relationships:                      # EDA: 6 K-tags (8,516 rows) missing from the lookup
+              to: ref('stg_citation_descriptions')
+              field: deficiency_tag_number
+              config: {severity: warn}
+
+  - name: stg_penalties
+    data_tests:
+      - unique_combination_of_columns:          # EDA: 223 same-day duplicate groups (real, two fines)
+          combination_of_columns: [ccn, penalty_date, penalty_type, snapshot]
+          config: {severity: warn}
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships: {to: ref('stg_provider_info'), field: ccn}
+
+  - name: stg_ownership
+    columns:
+      - name: ccn
+        data_tests:
+          - not_null
+          - relationships: {to: ref('stg_provider_info'), field: ccn}
+
+  # ---------- periodic measures ----------
+  - name: stg_survey_summary
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, inspection_cycle, snapshot]
+
+  - name: stg_quality_msr_mds
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, measure_code, snapshot]
+    columns:
+      - name: measure_code
+        data_tests:
+          - relationships: {to: ref('stg_data_collection_intervals'), field: measure_code}
+
+  - name: stg_quality_msr_claims
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, measure_code, snapshot]
+    columns:
+      - name: measure_code
+        data_tests:
+          - relationships: {to: ref('stg_data_collection_intervals'), field: measure_code}
+
+  - name: stg_snf_qrp_provider
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, measure_code, snapshot]
+
+  # Swing beds: hospital CCNs, so deliberately no relationship to provider info
+  - name: stg_snf_qrp_swing_beds
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, measure_code, snapshot]
+
+  # ---------- reference tables ----------
+  - name: stg_citation_descriptions
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [deficiency_prefix, deficiency_tag_number, snapshot]
+
+  - name: stg_data_collection_intervals
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [measure_code, snapshot]
+
+  - name: stg_state_us_averages
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [state_or_nation, snapshot]
