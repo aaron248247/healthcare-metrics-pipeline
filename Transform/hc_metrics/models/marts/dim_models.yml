@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: dim_provider_history
+    description: SCD2 provider dimension; one row per facility per distinct version of its attributes.
+    columns:
+      - name: provider_sk
+        data_tests: [unique, not_null]
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, valid_from_snapshot]
+
+  - name: dim_provider
+    description: Current version of each provider, including the unknown-provider row (ccn = '-1').
+    columns:
+      - name: ccn
+        data_tests: [unique, not_null]
+
+  - name: dim_citation
+    columns:
+      - name: citation_key
+        data_tests: [unique, not_null]
+
+  - name: dim_measure
+    columns:
+      - name: measure_code
+        data_tests: [unique, not_null]
+
+  - name: dim_state
+    columns:
+      - name: state_code
+        data_tests: [unique, not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]

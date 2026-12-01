@@ -1,0 +1,69 @@
+version: 2
+
+# Every fact row must point at a provider version (real or the unknown row).
+models:
+  - name: fct_deficiency
+    columns:
+      - name: deficiency_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests:
+          - not_null
+          - relationships: {to: ref('dim_provider_history'), field: provider_sk}
+      - name: citation_key
+        data_tests:
+          - relationships: {to: ref('dim_citation'), field: citation_key}
+
+  - name: fct_penalty
+    columns:
+      - name: penalty_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests:
+          - not_null
+          - relationships: {to: ref('dim_provider_history'), field: provider_sk}
+
+  - name: fct_inspection
+    columns:
+      - name: inspection_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests: [not_null]
+
+  - name: fct_quality_measure
+    columns:
+      - name: quality_measure_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests: [not_null]
+      - name: measure_code
+        data_tests:
+          - relationships: {to: ref('dim_measure'), field: measure_code}
+
+  - name: fct_survey_summary
+    columns:
+      - name: survey_summary_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests: [not_null]
+
+  - name: fct_covid_vax
+    columns:
+      - name: covid_vax_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests: [not_null]
+
+  - name: fct_vbp
+    columns:
+      - name: vbp_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests: [not_null]
+
+  - name: bridge_ownership
+    columns:
+      - name: ownership_id
+        data_tests: [unique, not_null]
+      - name: provider_sk
+        data_tests: [not_null]

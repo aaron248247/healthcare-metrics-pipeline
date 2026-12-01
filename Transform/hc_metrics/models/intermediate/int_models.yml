@@ -1,0 +1,31 @@
+version: 2
+
+# Intermediate models: the EDA fixes. These tests should all PASS
+# (the staging WARNs are resolved here).
+
+models:
+  - name: int_citation_descriptions
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [deficiency_prefix, deficiency_tag_number, snapshot]
+
+  - name: int_provider_spine
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, snapshot]
+
+  - name: int_penalties
+    columns:
+      - name: penalty_id
+        data_tests: [unique, not_null]
+
+  - name: int_deficiencies
+    columns:
+      - name: deficiency_id
+        data_tests: [unique, not_null]
+      - name: lookup_deficiency_description   # every citation now finds a description (real or stub)
+        data_tests: [not_null]
+      - name: deficiency_type
+        data_tests:
+          - accepted_values:
+              values: ['health', 'fire_safety']
