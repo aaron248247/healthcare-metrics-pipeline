@@ -37,7 +37,7 @@ collection as (
 
 )
 
-, measures as (
+, measure_dim as (
 
     select
         m.measure_code,
@@ -68,5 +68,5 @@ collection as (
 select
     m.* exclude (measure_description),
     coalesce(m.measure_description, q.qrp_description) as measure_description
-from measures m
+from measure_dim m
 left join qrp q on q.measure_code = m.measure_code
