@@ -21,3 +21,9 @@ models:
     marts:
       +schema: MARTS
       +materialized: table
+seeds:
+  hc_metrics:
+    +schema: STAGING
+    +column_types:
+      measure_code: varchar
+      measure_description: varchar

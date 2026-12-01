@@ -1,0 +1,61 @@
+measure_code,measure_description
+S_004_01,Rate of potentially preventable hospital readmissions 30 days after discharge from a SNF
+S_004_01_PPR_PD_COMP_PERF,Comparative performance category
+S_004_01_PPR_PD_OBS,Unadjusted potentially preventable readmission rate
+S_004_01_PPR_PD_OBS_READM,Number of potentially preventable readmissions following discharge
+S_004_01_PPR_PD_RSRR,Risk-standardized potentially preventable readmission rate (RSRR)
+S_004_01_PPR_PD_RSRR_2_5,Lower limit of the 95% confidence interval on the RSRR
+S_004_01_PPR_PD_RSRR_97_5,Upper limit of the 95% confidence interval on the RSRR
+S_004_01_PPR_PD_VOLUME,Number of eligible stays
+S_005_02,Rate of successful return to home or community from a SNF
+S_005_02_DTC_COMP_PERF,Comparative performance category
+S_005_02_DTC_NUMBER,Observed number of discharges to community (DTC)
+S_005_02_DTC_OBS_RATE,Observed discharge to community rate
+S_005_02_DTC_RS_RATE,Risk-standardized discharge to community rate
+S_005_02_DTC_RS_RATE_2_5,Lower limit of the 95% confidence interval on the risk-standardized discharge to community rate
+S_005_02_DTC_RS_RATE_97_5,Upper limit of the 95% confidence interval on the risk-standardized discharge to community rate
+S_005_02_DTC_VOLUME,Number of eligible stays for DTC measure
+S_006_01,Medicare Spending Per Beneficiary (MSPB) for residents in SNFs
+S_006_01_MSPB_NUMB,Number of eligible episodes
+S_006_01_MSPB_SCORE,MSPB score
+S_007_02,Percentage of residents whose medications were reviewed and who received follow-up care when medication issues were identified
+S_007_02_DENOMINATOR,Denominator
+S_007_02_NUMERATOR,Numerator
+S_007_02_OBS_RATE,Facility rate
+S_013_02,Percentage of SNF residents who experience one or more falls with major injury during their SNF stay
+S_013_02_DENOMINATOR,Denominator
+S_013_02_NUMERATOR,Numerator
+S_013_02_OBS_RATE,Facility rate
+S_024_05,Percentage of residents who are at or above an expected ability to care for themselves at discharge
+S_024_05_DENOMINATOR,Denominator
+S_024_05_NUMERATOR,Numerator
+S_024_05_OBS_RATE,Facility rate
+S_025_05,Percentage of residents who are at or above an expected ability to move around at discharge
+S_025_05_DENOMINATOR,Denominator
+S_025_05_NUMERATOR,Numerator
+S_025_05_OBS_RATE,Facility rate
+S_038_02,Percentage of residents with pressure ulcers/pressure injuries that are new or worsened
+S_038_02_ADJ_RATE,Facility adjusted rate
+S_038_02_DENOMINATOR,Denominator
+S_038_02_NUMERATOR,Numerator
+S_038_02_OBS_RATE,Facility observed rate
+S_039_01,Percentage of infections patients got during their SNF stay that resulted in hospitalization
+S_039_01_HAI_COMP_PERF,Comparative performance category
+S_039_01_HAI_NUMBER,Observed number of healthcare-Associated Infections
+S_039_01_HAI_OBS_RATE,Observed healthcare-associated infection rate
+S_039_01_HAI_RS_RATE,Risk-standardized healthcare-associated infection rate
+S_039_01_HAI_RS_RATE_2_5,Lower 95% confidence limit of the risk-standardized healthcare-associated infection rate
+S_039_01_HAI_RS_RATE_97_5,Upper 95% confidence limit of the risk-standardized healthcare-associated infection rate
+S_039_01_HAI_VOLUME,Number of eligible stays
+S_040_02,Percentage of SNF healthcare personnel who are up to date with their COVID-19 vaccines
+S_040_02_DENOMINATOR,Number of health care workers
+S_040_02_NUMERATOR,Number of health care workers vaccinated
+S_040_02_OBS_RATE,Rate of COVID-19 vaccination
+S_041_01,Percentage of healthcare personnel who got a flu shot for the current season
+S_041_01_DENOMINATOR,Number of health care workers
+S_041_01_NUMERATOR,Number of health care workers vaccinated
+S_041_01_OBS_RATE,Rate of flu vaccination
+S_042_01,Percentage of residents who are at or above an expected ability to care for themselves and move around at discharge
+S_042_01_DENOMINATOR,Denominator
+S_042_01_NUMERATOR,Numerator
+S_042_01_OBS_RATE,Facility Rate

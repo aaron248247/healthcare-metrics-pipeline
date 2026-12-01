@@ -1,0 +1,9 @@
+version: 2
+seeds:
+  - name: snf_qrp_measure_codes
+    description: SNF QRP measure codes and descriptions from NH Data Dictionary Table 21
+    columns:
+      - name: measure_code
+        data_tests: [unique, not_null]
+      - name: measure_description
+        data_tests: [not_null]

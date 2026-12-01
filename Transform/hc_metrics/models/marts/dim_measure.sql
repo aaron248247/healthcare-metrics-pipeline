@@ -37,12 +37,36 @@ collection as (
 
 )
 
+, measures as (
+
+    select
+        m.measure_code,
+        m.measure_description,
+        m.measure_source
+        {%- for c in dci_cols %},
+        {{ c }}
+        {%- endfor %}
+    from latest m
+    left join collection d on d.measure_code = m.measure_code
+
+)
+
+, qrp as (
+
+    select
+        c.measure_code,
+        case when p.measure_code is not null and c.measure_code <> p.measure_code
+             then p.measure_description || ' - ' || c.measure_description
+             else c.measure_description
+        end as qrp_description
+    from {{ ref('snf_qrp_measure_codes') }} c
+    left join {{ ref('snf_qrp_measure_codes') }} p
+      on p.measure_code = regexp_substr(c.measure_code, '^S_[0-9]{3}_[0-9]{2}')
+
+)
+
 select
-    m.measure_code,
-    m.measure_description,
-    m.measure_source
-    {%- for c in dci_cols %},
-    {{ c }}
-    {%- endfor %}
-from latest m
-left join collection d on d.measure_code = m.measure_code
+    m.* exclude (measure_description),
+    coalesce(m.measure_description, q.qrp_description) as measure_description
+from measures m
+left join qrp q on q.measure_code = m.measure_code

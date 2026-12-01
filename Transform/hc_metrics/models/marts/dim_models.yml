@@ -25,6 +25,11 @@ models:
     columns:
       - name: measure_code
         data_tests: [unique, not_null]
+      - name: measure_description
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
 
   - name: dim_state
     columns:
