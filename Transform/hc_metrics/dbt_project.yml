@@ -21,6 +21,10 @@ models:
     marts:
       +schema: MARTS
       +materialized: table
+    metrics:
+      +schema: METRICS
+      +materialized: table
+    
 seeds:
   hc_metrics:
     +schema: STAGING

@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: met_facility_snapshot
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ccn, snapshot]
+    columns:
+      - name: provider_sk
+        data_tests: [not_null]
+  - name: met_state_snapshot
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [state, snapshot]
+  - name: met_facility_rankings
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [ranking, snapshot, rank_no]
+  - name: met_staffing_vs_occupancy
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [snapshot, occupancy_band]
+  - name: met_correlations
+    data_tests:
+      - unique_combination_of_columns:
+          combination_of_columns: [snapshot, pair]
