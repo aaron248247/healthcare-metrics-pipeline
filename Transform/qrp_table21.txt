@@ -1,0 +1,342 @@
+Measure Code on Provider Data Description
+S_004_01: Rate of potentially preventable hospital readmissions 30 days after discharge from a SNF
+S_004_01_PPR_PD_OBS_READM Number of potentially preventable readmissions following
+discharge
+S_004_01_PPR_PD_VOLUME Number of eligible stays
+S_004_01_PPR_PD_OBS Unadjusted potentially preventable readmission rate
+S_004_01_PPR_PD_RSRR Risk-standardized potentially preventable readmission rate
+(RSRR)
+S_004_01_PPR_PD_RSRR_2_5 Lower limit of the 95% confidence interval on the RSRR
+S_004_01_PPR_PD_RSRR_97_5 Upper limit of the 95% confidence interval on the RSRR
+S_004_01_PPR_PD_COMP_PERF Comparative performance category
+S_005_02: Rate of successful return to home or community from a SNF
+S_005_02_DTC_NUMBER Observed number of discharges to community (DTC)
+S_005_02_DTC_VOLUME Number of eligible stays for DTC measure
+S_005_02_DTC_OBS_RATE Observed discharge to community rate
+S_005_02_DTC_RS_RATE Risk-standardized discharge to community rate
+S_005_02_DTC_RS_RATE_2_5 Lower limit of the 95% confidence interval on the risk-
+standardized discharge to community rate
+S_005_02_DTC_RS_RATE_97_5 Upper limit of the 95% confidence interval on the risk-
+standardized discharge to community rate
+S_005_02_DTC_COMP_PERF Comparative performance category
+S_006_01: Medicare Spending Per Beneficiary (MSPB) for residents in SNFs
+S_006_01_MSPB_NUMB Number of eligible episodes
+S_006_01_MSPB_SCORE MSPB score
+S_007_02: Percentage of residents whose medications were reviewed and who received follow-up
+care when medication issues were identified
+S_007_02_NUMERATOR Numerator
+S_007_02_DENOMINATOR Denominator
+S_007_02_OBS_RATE Facility rate
+S_013_02: Percentage of SNF residents who experience one or more falls with major injury during
+their SNF stay
+S_013_02_NUMERATOR Numerator
+S_013_02_DENOMINATOR Denominator
+S_013_02_OBS_RATE Facility rate
+S_024_05: Percentage of residents who are at or above an expected ability to care for themselves at
+discharge
+S_024_05_NUMERATOR Numerator
+S_024_05_DENOMINATOR Denominator
+S_024_05_OBS_RATE Facility rate
+S_025_05: Percentage of residents who are at or above an expected ability to move around at
+discharge
+S_025_05_NUMERATOR Numerator
+S_025_05_DENOMINATOR Denominator
+S_025_05_OBS_RATE Facility rate
+S_038_02: Percentage of residents with pressure ulcers/pressure injuries that are new or worsened
+S_038_02_NUMERATOR Numerator
+S_038_02_DENOMINATOR Denominator
+Nursing Home Data Dictionary, updated October 2024 39
+Table 23: Provider Data Measure Codes
+Measure Code on Provider Data Description
+S_038_02_OBS_RATE Facility observed rate
+S_038_02_ADJ_RATE Facility adjusted rate
+S_039_01: Percentage of infections patients got during their SNF stay that resulted in hospitalization
+S_039_01_HAI_NUMBER Observed number of healthcare-Associated Infections
+S_039_01_HAI_VOLUME Number of eligible stays
+S_039_01_HAI_OBS_RATE Observed healthcare-associated infection rate
+S_039_01_HAI_RS_RATE Risk-standardized healthcare-associated infection rate
+S_039_01_HAI_RS_RATE_2_5 Lower 95% confidence limit of the risk-standardized
+healthcare-associated infection rate
+S_039_01_HAI_RS_RATE_97_5 Upper 95% confidence limit of the risk-standardized
+healthcare-associated infection rate
+S_039_01_HAI_COMP_PERF Comparative performance category
+S_040_02: Percentage of SNF healthcare personnel who are up to date with their COVID-19 vaccines
+S_040_02_NUMERATOR Number of health care workers vaccinated
+S_040_02_DENOMINATOR Number of health care workers
+S_040_02_OBS_RATE Rate of COVID-19 vaccination
+S_041_01: Percentage of healthcare personnel who got a flu shot for the current season
+S_041_01_NUMERATOR Number of health care workers vaccinated
+S_041_01_DENOMINATOR Number of health care workers
+S_041_01_OBS_RATE Rate of flu vaccination
+S_042_01: Percentage of residents who are at or above an expected ability to care for themselves and
+move around at discharge
+S_042_01_NUMERATOR Numerator
+S_042_01_DENOMINATOR Denominator
+S_042_01_OBS_RATE Facility Rate
+Table 24: Additional information on footnote usage for SNF QRP measures
+Footnote Footnote as displayed on Care
+Footnote details
+number Compare
+• SNF has been open for less than 6
+Newly certified nursing home with months.
+less than 12-15 months of data • Minimum denominator to publicly report
+available or the nursing home opened for assessment-based and claims-based
+1
+less than 6 months ago, and there measures was not met (denominator is 0
+were no data to submit or claims for because of measure exclusion).
+this measure. • There were no healthcare personnel
+reported by the provider.
+• Data suppressed by CMS for one or more
+CMS determined that the percentage
+quarters (facility-specific).
+7 was not accurate, or data suppressed
+• Data suppressed by CMS for one or more
+by CMS for one or more quarters.
+quarters (all facilities).
+Nursing Home Data Dictionary, updated October 2024 40
+Table 24: Additional information on footnote usage for SNF QRP measures
+Footnote Footnote as displayed on Care
+Footnote details
+number Compare
+• Minimum denominator to publicly report
+for assessment-based measures and
+MSPB claims-based measure is 20
+The number of residents or resident
+(denominator is between 1-19).
+9 stays is too small to report. Call the
+• Minimum denominator to publicly report
+facility to discuss this quality measure.
+for the PPR, DTC and SNF HAI claims-
+based measures is 25 (denominator is
+between 1-24).
+• There was no data (assessment, CDC,
+The data for this measure is missing or
+claims) to submit for this measure
+10 was not submitted. Call the facility to
+because there were no patients admitted
+discuss this quality measure.
+and discharged from the facility.
+• Results were based on data reported from
+Results are based on a shorter time less than the maximum possible time
+13
+period than required. period used to collect data for the
+measure (assessment-based)
+This nursing home is not required to • There are no SNF QRP measures data
+14 submit data for the Skilled Nursing available for this nursing home.
+Facility Quality Reporting Program.
+Nursing Home Data Dictionary, updated October 2024 41
+Table 25: Care Compare Anticipated SNF Refreshes and Data Collection Timeframes
+This table provides the data collection timeframes for quality measures in the SNF QRP displayed on the Care Compare website for October 2024
+- October 2025. The first column displays the plain-language measure name used on the Compare website, the second column displays the full
+technical measure name, the third column displays the data collection periods and reporting frequency, and the last columns contain the
+timeframe for each quarterly Care Compare website refresh. Periods of performance are subject to change.
+Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes
+Data collection Data Collection Timeframes Displayed on Care Compare
+Care Compare Technical Measure Name Periods and October January April July October
+Measure Name (CMS Measure ID) Reporting 2024 2025 2025 2025 2025
+Frequency
+Percentage of Drug Regimen Review Collection period: Q1 2023 – Q2 2023 – Q3 2023 – Q4 2023 – Q1 2024 –
+residents whose Conducted with Follow-Up four rolling Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+medications were for Identified Issues—PAC quarters (12
+reviewed and who SNF QRP (CMS ID: S007.02) months).
+received follow- Refreshed
+up care when quarterly.
+medication issues
+were identified
+Percentage of SNF Application of Percent of Collection period: Q1 2023 – Q2 2023 – Q3 2023 – Q4 2023 – Q1 2024 –
+residents who Residents Experiencing One four rolling Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+experience one or or More Falls with Major quarters (12
+more falls with Injury (Long Stay) (CMS ID: months).
+major injury S013.02) Refreshed
+during their SNF quarterly.
+stay
+Percentage of Application of IRF Collection period: Q1 2023 – Q2 2023 – Q3 2023 – Q4 2023 – Q1 2024 –
+residents who are Functional Outcome four rolling Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+at or above an Measure: Discharge Self- quarters (12
+expected ability to Care Score for Medical months).
+care for Rehabilitation Patients Refreshed
+themselves at (CMS ID: S024.05) quarterly.
+discharge
+Nursing Home Data Dictionary, updated October 2024 42
+Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes
+Data collection Data Collection Timeframes Displayed on Care Compare
+Care Compare Technical Measure Name Periods and October January April July October
+Measure Name (CMS Measure ID) Reporting 2024 2025 2025 2025 2025
+Frequency
+Percentage of Application of IRF Collection period: Q1 2023 – Q2 2023 – Q3 2023 – Q4 2023 – Q1 2024 –
+residents who are Functional Outcome four rolling Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+at or above an Measure: Discharge quarters (12
+expected ability to Mobility Score for Medical months).
+move around at Rehabilitation Patients Refreshed
+discharge (CMS ID: S025.05) quarterly.
+Percentage of Changes in Skin Integrity Collection period: Q1 2023 – Q2 2023 – Q3 2023 – Q4 2023 – Q1 2024 –
+residents with Post-Acute Care: Pressure four rolling Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+pressure Ulcer/Injury (CMS ID: quarters (12
+ulcers/pressure S038.02) months).
+injuries that are Refreshed
+new or worsened quarterly.
+Percentage of Discharge Function Score Collection period: Q1 2023 – Q2 2023 – Q3 2023 – Q4 2023 – Q1 2024 –
+residents who are (CMS ID: S042.01) four rolling Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+at or above an quarters (12
+expected ability to months).
+care for Refreshed
+themselves and quarterly.
+move around at
+discharge
+TBD Transfer of Health Collection period: N/A N/A N/A N/A Q1 2024 –
+Information to the Provider- four rolling Q4 2024
+Post-Acute Care (PAC) (CMS quarters (12
+ID: S43.01) months).
+Refreshed
+quarterly.
+Nursing Home Data Dictionary, updated October 2024 43
+Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes
+Data collection Data Collection Timeframes Displayed on Care Compare
+Care Compare Technical Measure Name Periods and October January April July October
+Measure Name (CMS Measure ID) Reporting 2024 2025 2025 2025 2025
+Frequency
+TBD COVID-19 Vaccine: Percent Collection period: N/A N/A N/A N/A Q4 2024
+of Patients/Residents Who 3 months.
+Are Up to Date (CMS ID: Refreshed
+S045.01) quarterly.
+Percentage of SNF COVID–19 Vaccination Collection period: Q4 2023 Q1 2024 Q2 2024 Q3 2024 Q4 2024
+healthcare Coverage among Healthcare 3 months.
+personnel who Personnel (HCP) (CMS ID: Refreshed
+are up to date S40.02) quarterly.
+with their COVID-
+19 vaccines
+Percentage of Influenza Vaccination Collection period: Q4 2023 – Q4 2023 – Q4 2023 – Q4 2023 – Q4 2024 –
+healthcare Coverage Among 6 months. Q1 2024 Q1 2024 Q1 2024 Q1 2024 Q1 2025
+personnel who Healthcare Personnel (CMS Refreshed
+got a flu shot for ID: S041.01) annually.
+the current season
+Rate of potentially Potentially Preventable 30- Collection period: Q4 2021 – Q4 2021 – Q4 2021 – Q4 2021 – Q4 2022 –
+preventable Day Post-Discharge 24 months. Q3 2023 Q3 2023 Q3 2023 Q3 2023 Q3 2024
+hospital Readmission Measure - SNF Refreshed
+readmissions 30 QRP (CMS ID: S004.01) annually.
+days after
+discharge from a
+SNF
+Rate of successful Discharge to Community- Collection period: Q4 2021 – Q4 2021 – Q4 2021 – Q4 2021 – Q4 2022 –
+return to home or Post Acute Care SNF (CMS 24 months. Q3 2023 Q3 2023 Q3 2023 Q3 2023 Q3 2024
+community from a ID: S005.02) Refreshed
+SNF annually.
+Nursing Home Data Dictionary, updated October 2024 44
+Table 25: Care Compare Anticipated SNF Anticipated Refreshes and Data Collection Timeframes
+Data collection Data Collection Timeframes Displayed on Care Compare
+Care Compare Technical Measure Name Periods and October January April July October
+Measure Name (CMS Measure ID) Reporting 2024 2025 2025 2025 2025
+Frequency
+Medicare Medicare Spending Per Collection period: Q4 2021 – Q4 2021 – Q4 2021 – Q4 2021 – Q4 2022 –
+Spending Per Beneficiary - SNF PAC QRP 24 months. Q3 2023 Q3 2023 Q3 2023 Q3 2023 Q3 2024
+Beneficiary (CMS ID: S006.01) Refreshed
+(MSPB) for annually.
+residents in SNFs
+Percentage of SNF Healthcare-Associated Collection period: Q4 2022 – Q4 2022 – Q4 2022 – Q4 2022 – Q4 2023 –
+infections patients Infections (HAI) Requiring 12 months. Q3 2023 Q3 2023 Q3 2023 Q3 2023 Q3 2024
+got during their Hospitalization (CMS ID: Refreshed
+SNF stay that S39.01) annually.
+resulted in
+hospitalization
+Nursing Home Data Dictionary, updated October 2024 45
+Section III – Skilled Nursing Facility Value-Based Purchasing (SNF VBP) Program
+Table 26. FY 2024 SNF VBP Facility-Level Dataset variables
+Variable Name (Column Description Variable
+Header) Type
+SNF VBP Program A skilled nursing facility's (SNF's) national rank among Text
+Ranking eligible, included SNFs in the SNF VBP Program.
+Footnote -- SNF VBP Footnote for the SNF VBP Program Ranking Text
+Program Ranking
+CMS Certification Centers for Medicare & Medicaid Services (CMS) Text (6)
+Number (CCN) Certification Number (CCN)
+Provider Name Provider name Text
+Provider Address Provider address Text
+City/Town Provider city/town Text
+State Provider state (2-digit postal code abbreviation) Text (2)
+ZIP Code Provider ZIP code Numeric
+Baseline Period: FY 2019 A SNF's rate of unplanned readmissions in the baseline Text
+Risk-Standardized period (FY 2019), adjusted for stay-level risk factors such
+Readmission Rate as clinical characteristics and comorbidities.
+Footnote -- Baseline Footnote for the Baseline Period: FY 2019 Risk- Text
+Period: FY 2019 Risk- Standardized Readmission Rate
+Standardized
+Readmission Rate
+Performance Period: FY A SNF's rate of unplanned readmissions in the Numeric
+2022 Risk-Standardized performance period (FY 2022), adjusted for stay-level risk
+Readmission Rate factors such as clinical characteristics and comorbidities.
+Footnote -- Performance Footnote for the Performance Period: FY 2022 Risk- Text
+Period: FY 2022 Risk- Standardized Readmission Rate
+Standardized
+Readmission Rate
+Achievement Score A measure of how well a SNF performed during the Numeric
+performance period (FY 2022) compared with national
+SNF performance during the baseline period (FY 2019).
+Scores range from 0 to 100, with higher scores indicating
+better performance.
+Footnote -- Achievement Footnote for the Achievement score Text
+Score
+Improvement Score A measure of how much a SNF has improved from the Text
+baseline period (FY 2019) to the performance period (FY
+2022). Scores range from 0 to 90, with higher scores
+indicating better performance.
+Footnote -- Improvement Footnote for the Improvement score Text
+Score
+Nursing Home Data Dictionary, updated October 2024 46
+Table 26. FY 2024 SNF VBP Facility-Level Dataset variables
+Variable Name (Column Description Variable
+Header) Type
+Performance Sore The higher of a SNF's achievement score and Numeric
+improvement score. Scores range from 0 to 100, with
+higher scores indicating better performance. CMS uses
+this score to calculate incentive payment multipliers for
+the SNF VBP Program.
+Footnote -- Performance Footnote for the Performance score Text
+Score
+Incentive Payment A multiplier assigned to a SNF based on its performance Numeric
+Multiplier in the SNF VBP Program. When payments are made to a
+SNF's Medicare fee-for-service (FFS) Part A claims in FY
+2024, CMS multiplies the SNF's adjusted federal per diem
+rate by this multiplier.
+Footnote -- Incentive Footnote for the Incentive Payment Multiplier Text
+Payment Multiplier
+Table 27. FY 2024 SNF VBP Aggregate Performance Dataset variables
+Variable Name (Column Description Variable Type
+Header)
+Baseline Period: FY 2019 The SNF VBP Program's national unadjusted rate of Numeric
+National Average unplanned readmissions in the baseline period (FY
+Readmission Rate 2019).
+Performance Period: FY The SNF VBP Program's national unadjusted rate of Numeric
+2022 National Average unplanned readmissions in the performance period (FY
+Readmission Rate 2022).
+The 25th percentile of national SNF performance on Numeric
+the SNF 30-Day All-Cause Readmission Measure
+FY 2024 Achievement (SNFRM) during the baseline period (FY 2019). This
+Threshold value was previously published in the FY 2022 SNF
+Prospective Payment System (PPS) final rule (86 FR
+42513).
+The mean of the top decile of national SNF Numeric
+performance on the SNFRM during the baseline period
+FY 2024 Benchmark
+(FY 2019). This value was previously published in the FY
+2022 SNF PPS final rule (86 FR 42513).
+Range of Performance The range of SNF VBP Program performance scores for Numeric range
+Scores the FY 2024 SNF VBP Program year.
+Total Number of SNFs Numeric
+The total number of SNFs receiving SNF VBP Program
+Receiving Value-Based
+value-based incentive payments in FY 2024.
+Incentive Payments
+Range of Incentive The range of SNF VBP Program incentive payment Numeric range
+Payment Multipliers multipliers for the FY 2024 SNF VBP Program year.
+Nursing Home Data Dictionary, updated October 2024 47
+Table 27. FY 2024 SNF VBP Aggregate Performance Dataset variables
+Variable Name (Column Description Variable Type
+Header)
+Range of Value-B ased The range of SNF VBP Program value-based incentive Dollar range
+Incentive Payments ($) payments paid to SNFs in FY 2024.
+Total Amount of Value- Dollars
+The total amount of SNF VBP Program value-based
+Based Incentive Payments
+incentive payments paid to SNFs in FY 2024.
+($)
+Nursing Home Data Dictionary, updated October 2024 48

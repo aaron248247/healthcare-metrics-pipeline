@@ -1,31 +1,27 @@
 """
-drive_sync -- copy new or changed CMS Nursing Home CSVs from a Google Drive folder to S3.
+drive_sync planner -- decide which CMS Nursing Home CSVs in a Google Drive folder need copying to S3.
 
 Runs daily (EventBridge Scheduler). For every CSV in the Drive folder:
   1. map the file name to a dataset + snapshot  -> versioned key
         raw/source=cms_nh/dataset=<d>/snapshot=<s>/<stem>__<md5[:8]>.csv
-     The md5 suffix makes every file version its own S3 object: raw/ is never overwritten.
-     A re-issued file with the same name but new contents lands beside the original.
-  2. skip it if that exact version is already in S3 (or, for files landed before versioned
-     names were introduced, if the old un-suffixed key holds the same Drive md5)
-  3. otherwise stream it Drive -> S3 (multipart, never held in memory), checking on the way:
-       - the header row matches the dataset's contract (contracts.json)
-       - the bytes' md5 matches Drive's md5Checksum
-  4. files that fail a check go to quarantine/<date>/ with a .reason.txt beside them
+  2. skip it if that exact version is already in S3 (or under the older un-suffixed key)
+  3. read only the first 64 KB (HTTP Range) and check the header against contracts.json;
+     a failing file goes to quarantine/<date>/ with a .reason.txt
+  4. create one job row in DynamoDB (conditional put: once per file version) and send one
+     SQS message. copier.py then copies the file in parts, resuming across invocations,
+     so no file is limited by Lambda's 15-minute timeout.
   5. one manifest per run is written to manifests/run=<timestamp>.jsonl
 
 Environment variables
   BUCKET            S3 bucket name, e.g. hc-metrics-lake
   DRIVE_FOLDER_ID   the id at the end of the Drive folder URL
-  SECRET_ID         Secrets Manager secret holding the service-account JSON key
-  GOOGLE_KEY_FILE   (local testing only) path to the key JSON instead of SECRET_ID
+  JOBS_TABLE        DynamoDB table, e.g. drive_sync_jobs
+  COPY_QUEUE_URL    SQS queue the copier reads, e.g. .../drive-sync-copy
   RAW_PREFIX        optional, default raw/source=cms_nh
 """
 from __future__ import annotations
 
 import csv
-import hashlib
-import io
 import json
 import logging
 import os
@@ -34,7 +30,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import boto3
-from boto3.s3.transfer import TransferConfig
 
 log = logging.getLogger()
 log.setLevel(logging.INFO)
@@ -42,9 +37,7 @@ log.setLevel(logging.INFO)
 DRIVE_SCOPE = ["https://www.googleapis.com/auth/drive.readonly"]
 DRIVE_API = "https://www.googleapis.com/drive/v3/files"
 RAW_PREFIX = os.environ.get("RAW_PREFIX", "raw/source=cms_nh")
-SAFETY_MS = 90_000            # stop starting new files when < 90 s of Lambda time remains
 PEEK_BYTES = 64 * 1024        # enough to read the header row
-CHUNK = 8 * 1024 * 1024
 
 MONTHS = {m: i for i, m in enumerate(
     ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
@@ -104,8 +97,18 @@ def raw_key(dataset: str, snapshot: str, file_name: str, md5: str | None = None)
     return f"{folder}/{stem}__{md5[:8]}{dot}{ext}" if dot else f"{folder}/{file_name}__{md5[:8]}"
 
 
+FISCAL_YEAR = re.compile(r"\bfy ?\d{4}\b")
+
+
 def normalise(cols: list[str]) -> list[str]:
-    return [re.sub(r"\s+", " ", c.replace("﻿", "")).strip().lower() for c in cols]
+    """Lower-case, collapse spaces, drop a BOM, and mask fiscal years ('FY 2023' -> 'fy ####').
+    CMS VBP headers name the program year, so they change every year without the columns
+    changing; masking lets a new year pass while a real rename or reorder still fails."""
+    out = []
+    for c in cols:
+        c = re.sub(r"\s+", " ", c.replace("﻿", "")).strip().lower()
+        out.append(FISCAL_YEAR.sub("fy ####", c))
+    return out
 
 
 def header_problem(peek: bytes, expected: list[str] | None) -> str | None:
@@ -129,35 +132,10 @@ def header_problem(peek: bytes, expected: list[str] | None) -> str | None:
         return None
     missing = [c for c in want if c not in got]
     extra = [c for c in got if c not in want]
+    if not missing and not extra:
+        first = next(i for i, (g, w) in enumerate(zip(got, want)) if g != w)
+        return f"columns reordered: position {first + 1} is '{got[first]}', expected '{want[first]}'"
     return f"header mismatch: missing={missing[:5]} extra={extra[:5]} (got {len(got)} cols, want {len(want)})"
-
-
-class HashingReader(io.RawIOBase):
-    """File-like wrapper: replays `head`, then reads from `stream`, hashing and counting lines."""
-
-    def __init__(self, head: bytes, stream):
-        self._head, self._stream = head, stream
-        self.md5, self.bytes, self.lines = hashlib.md5(), 0, 0
-
-    def readable(self):
-        return True
-
-    def read(self, n: int = -1) -> bytes:
-        if self._head:
-            out = self._head if n < 0 else self._head[:n]
-            self._head = self._head[len(out):]
-        else:
-            out = self._stream.read() if n < 0 else self._stream.read(n)
-        if out:
-            self.md5.update(out)
-            self.bytes += len(out)
-            self.lines += out.count(b"\n")
-        return out
-
-    def readinto(self, b):
-        data = self.read(len(b))
-        b[:len(data)] = data
-        return len(data)
 
 
 # --------------------------------------------------------------------------- #
@@ -209,14 +187,6 @@ def list_folder(session, folder_id: str) -> list[dict]:
             return [f for f in files if f["name"].lower().endswith(".csv")]
 
 
-def open_download(session, file_id: str):
-    r = session.get(f"{DRIVE_API}/{file_id}", params={"alt": "media", "supportsAllDrives": "true"},
-                    stream=True, timeout=300)
-    r.raise_for_status()
-    r.raw.decode_content = True
-    return r
-
-
 # --------------------------------------------------------------------------- #
 # S3 helpers
 # --------------------------------------------------------------------------- #
@@ -243,22 +213,38 @@ def load_contracts() -> dict[str, list[str]]:
 
 
 # --------------------------------------------------------------------------- #
-# Handler
+# Planner handler
 # --------------------------------------------------------------------------- #
-def handler(event, context, session=None, s3=None):
+STALE_SECONDS = 30 * 60       # a job not updated for 30 min with no copier on it gets re-sent
+
+
+def read_range(session, file_id: str, start: int, end: int) -> bytes:
+    """Bytes start..end (inclusive) of a Drive file, via an HTTP Range request."""
+    r = session.get(f"{DRIVE_API}/{file_id}", params={"alt": "media", "supportsAllDrives": "true"},
+                    headers={"Range": f"bytes={start}-{end}"}, timeout=300)
+    r.raise_for_status()
+    return r.content
+
+
+def jobs_table():
+    return boto3.resource("dynamodb").Table(os.environ["JOBS_TABLE"])
+
+
+def handler(event, context, session=None, s3=None, table=None, sqs=None):
+    """Plan the copies: one DynamoDB job + one SQS message per new file. The copier does the bytes."""
     bucket, folder = os.environ["BUCKET"], os.environ["DRIVE_FOLDER_ID"]
+    queue_url = os.environ["COPY_QUEUE_URL"]
     s3 = s3 or boto3.client("s3")
+    table = table or jobs_table()
+    sqs = sqs or boto3.client("sqs")
     session = session or drive_session()
+    conditional_failed = table.meta.client.exceptions.ConditionalCheckFailedException
     contracts = load_contracts()
     now = datetime.now(timezone.utc)
-    today = now.strftime("%Y-%m-%d")
-    cfg = TransferConfig(multipart_chunksize=CHUNK, multipart_threshold=CHUNK, max_concurrency=4)
+    today, now_iso = now.strftime("%Y-%m-%d"), now.isoformat()
 
     results, errors, contract_failures = [], 0, 0
     for f in sorted(list_folder(session, folder), key=lambda x: x["name"]):
-        if context and context.get_remaining_time_in_millis() < SAFETY_MS:
-            log.warning("Stopping early to stay inside the Lambda timeout; next run continues.")
-            break
         rec = {"file": f["name"], "drive_id": f["id"], "md5": f.get("md5Checksum"),
                "modified": f.get("modifiedTime")}
         try:
@@ -268,42 +254,49 @@ def handler(event, context, session=None, s3=None):
                 results.append({**rec, "status": "QUARANTINED", "reason": "unknown name"})
                 continue
             dataset, snapshot = cls
-            md5 = f.get("md5Checksum")
+            md5, size = f.get("md5Checksum"), int(f.get("size") or 0)
+            if not md5:
+                raise ValueError("Drive returned no md5Checksum; cannot version or verify this file")
             key = raw_key(dataset, snapshot, f["name"], md5)
-            legacy_key = raw_key(dataset, snapshot, f["name"])
-            rec.update(dataset=dataset, snapshot=snapshot, key=key)
+            rec.update(dataset=dataset, snapshot=snapshot, key=key, bytes=size)
 
-            # Already landed? This exact version, or the same content under the pre-versioning name.
-            if md5 and (existing_md5(s3, bucket, key) == md5 or existing_md5(s3, bucket, legacy_key) == md5):
+            # 1. Already landed? This exact version, or the same content under the pre-versioning name.
+            if existing_md5(s3, bucket, key) == md5 or existing_md5(s3, bucket, raw_key(dataset, snapshot, f["name"])) == md5:
                 results.append({**rec, "status": "SKIPPED"})
                 continue
 
-            resp = open_download(session, f["id"])
-            head = resp.raw.read(PEEK_BYTES)
+            # 2. Header contract, from the first 64 KB only (an HTTP Range request).
+            head = read_range(session, f["id"], 0, min(PEEK_BYTES, max(size, 1)) - 1)
             problem = header_problem(head, contracts.get(dataset))
-            reader = HashingReader(head, resp.raw)
             if problem:
-                # keep the rejected file itself for inspection, next to its reason
-                s3.upload_fileobj(reader, bucket, f"quarantine/{today}/{f['name']}", Config=cfg)
-                resp.close()
-                quarantine(s3, bucket, today, f, problem)
+                quarantine(s3, bucket, today, f, problem, body=head)   # keeps the header sample
                 contract_failures += 1
                 results.append({**rec, "status": "QUARANTINED", "reason": problem})
                 continue
 
-            meta = {"drive-id": f["id"], "drive-md5": f.get("md5Checksum") or "",
-                    "drive-modified": f.get("modifiedTime") or "", "dataset": dataset, "snapshot": snapshot}
-            s3.upload_fileobj(reader, bucket, key, ExtraArgs={"Metadata": meta}, Config=cfg)
-            resp.close()
-
-            got_md5 = reader.md5.hexdigest()
-            if f.get("md5Checksum") and got_md5 != f["md5Checksum"]:
-                s3.delete_object(Bucket=bucket, Key=key)     # versioning keeps a delete marker
-                raise IOError(f"md5 mismatch after copy: drive={f['md5Checksum']} s3={got_md5}")
-
-            results.append({**rec, "status": "LANDED", "bytes": reader.bytes,
-                            "rows": max(reader.lines - 1, 0)})
-            log.info("Landed %s (%s bytes)", key, reader.bytes)
+            # 3. Create the job, exactly once. The job id is the idempotency key:
+            #    the same file version always maps to the same row.
+            job_id = f"{f['id']}#{md5}"
+            job = {"job_id": job_id, "status": "QUEUED", "drive_id": f["id"], "file_name": f["name"],
+                   "md5": md5, "size": size, "dataset": dataset, "snapshot": snapshot,
+                   "s3_key": key, "drive_modified": f.get("modifiedTime") or "",
+                   "next_part": 1, "next_byte": 0, "lines": 0,
+                   "created_at": now_iso, "updated_at": now_iso}
+            try:
+                table.put_item(Item=job, ConditionExpression="attribute_not_exists(job_id)")
+                status = "QUEUED"
+            except conditional_failed:
+                # Seen before. Re-send only if it looks abandoned (e.g. a crash between put and send);
+                # the copier is idempotent, so a duplicate message is harmless.
+                old = table.get_item(Key={"job_id": job_id}, ConsistentRead=True)["Item"]
+                age = (now - datetime.fromisoformat(old["updated_at"])).total_seconds()
+                if old["status"] == "COMPLETE" or age < STALE_SECONDS:
+                    results.append({**rec, "status": f"JOB_{old['status']}"})
+                    continue
+                status = "REQUEUED"
+            sqs.send_message(QueueUrl=queue_url, MessageBody=json.dumps({"job_id": job_id}))
+            results.append({**rec, "status": status, "job_id": job_id})
+            log.info("%s %s -> %s", status, f["name"], key)
         except Exception as e:  # keep going with the other files, fail the run at the end
             errors += 1
             log.exception("Failed on %s", f["name"])
@@ -313,12 +306,12 @@ def handler(event, context, session=None, s3=None):
     s3.put_object(Bucket=bucket, Key=f"manifests/run={now.strftime('%Y%m%dT%H%M%SZ')}.jsonl",
                   Body=manifest.encode())
 
-    summary = {s: sum(1 for r in results if r["status"] == s)
-               for s in ("LANDED", "SKIPPED", "QUARANTINED", "ERROR")}
+    summary = {}
+    for r in results:
+        summary[r["status"]] = summary.get(r["status"], 0) + 1
     log.info("Summary: %s", summary)
     if errors or contract_failures:
         # Raising makes the invocation count as an error, which triggers the CloudWatch alarm.
-        # (Files with unknown names are quarantined but do not fail the run.)
         raise RuntimeError(f"{errors} error(s), {contract_failures} header-contract failure(s); "
                            f"see manifest and logs. Summary: {summary}")
     return summary

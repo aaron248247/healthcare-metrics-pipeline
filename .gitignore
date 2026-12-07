@@ -31,3 +31,6 @@ Thumbs.db
 # --- Local databases and Office temp files
 *.duckdb
 ~$*
+
+# ---Streamlit Secrets
+.streamlit/secrets.toml

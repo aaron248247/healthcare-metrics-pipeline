@@ -4,7 +4,8 @@
     {
       "Sid": "WriteLakePrefixes",
       "Effect": "Allow",
-      "Action": ["s3:PutObject", "s3:GetObject", "s3:DeleteObject", "s3:AbortMultipartUpload"],
+      "Action": ["s3:PutObject", "s3:GetObject", "s3:DeleteObject",
+                 "s3:AbortMultipartUpload", "s3:ListMultipartUploadParts"],
       "Resource": [
         "arn:aws:s3:::hc-metrics-lake/raw/*",
         "arn:aws:s3:::hc-metrics-lake/quarantine/*",
@@ -16,6 +17,18 @@
       "Effect": "Allow",
       "Action": "s3:ListBucket",
       "Resource": "arn:aws:s3:::hc-metrics-lake"
+    },
+    {
+      "Sid": "JobCheckpoints",
+      "Effect": "Allow",
+      "Action": ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:UpdateItem"],
+      "Resource": "arn:aws:dynamodb:us-east-1:727663801042:table/drive_sync_jobs"
+    },
+    {
+      "Sid": "CopyQueue",
+      "Effect": "Allow",
+      "Action": ["sqs:SendMessage", "sqs:ReceiveMessage", "sqs:DeleteMessage", "sqs:GetQueueAttributes"],
+      "Resource": "arn:aws:sqs:us-east-1:727663801042:drive-sync-copy"
     }
   ]
 }
